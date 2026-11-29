@@ -1,6 +1,6 @@
 # MoviePilot 插件仓库（LXT-A-X）
 
-> 适配 **MoviePilot V2 / V3** 的插件合集：字体与字幕处理、Emby 演职人员中文化、OpenClash 控制面板、MKV 工具箱。
+> 适配 **MoviePilot V2 / V3** 的插件合集：字体与字幕处理、Emby 演职人员中文化、OpenClash 控制面板、MKV 工具箱、音乐播放器。
 > 每个插件都有独立的详细使用手册，见下方「插件列表」与各插件目录下的 `README.md`。
 
 **仓库地址：** <https://github.com/LXT-A-X/MoviePilot-Plugins>
@@ -18,6 +18,7 @@
   - [字体分类管家 Zitifenlei](#字体分类管家-zitifenlei)
   - [OpenClash 控制面板 OpenClashPanel](#openclash-控制面板-openclashpanel)
   - [MKV 工具箱 MkvToolkit](#mkv-工具箱-mkvtoolkit)
+  - [音乐播放器 MusicPlayer](#音乐播放器-musicplayer)
 - [通用说明](#通用说明)
 - [常见问题](#常见问题)
 - [致谢与声明](#致谢与声明)
@@ -38,6 +39,7 @@ MoviePilot-Plugins/
     ├── embypeoplelocalize/
     ├── fontinassproxy/
     ├── mkvtoolkit/
+    ├── musicplayer/
     ├── openclashpanel/
     └── zitifenlei/
 ```
@@ -51,7 +53,7 @@ MoviePilot-Plugins/
    `https://github.com/LXT-A-X/MoviePilot-Plugins`
 2. 在插件市场中搜索插件名称（如「字体分类管家」），确认版本与你的 MoviePilot 主版本匹配（V2 / V3）后安装。
 3. 安装完成后进入插件「设置」页按手册配置目录/服务地址等参数，保存并**启用插件**。
-4. 部分插件需要容器内的外部工具或端口（如字体插件的 7z/unar 解压、字幕代理的 8097 反代端口、MKV 工具箱的 mkvmerge），具体见各插件手册的「前置条件」。
+4. 部分插件需要容器内的外部工具或端口（如字体插件的 7z/unar 解压、字幕代理的 8097 反代端口、MKV 工具箱的 mkvmerge、音乐播放器的 ffmpeg 转码），具体见各插件手册的「前置条件」。
 
 > **更新**：插件更新同样在插件市场完成。GitHub raw 索引有 CDN 缓存，刚发布的版本可能需要等待 1~5 分钟或重启 MoviePilot 后才会出现在市场里。
 
@@ -64,6 +66,7 @@ MoviePilot-Plugins/
 | **字体分类管家** Zitifenlei | 字体归档整理 + ASS 字幕缺字体检查 + 字体子集化内嵌 | ✅ 1.2.24 | ✅ 3.8.3 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/zitifenlei/README.md) · [V2 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v2/zitifenlei/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md) |
 | **OpenClash 控制面板** OpenClashPanel | MoviePilot 内查看/管理 OpenClash·Mihomo：状态、策略组、测速、访问检查、OpenWrt 管理 | — | ✅ 1.12.6 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/openclashpanel/README.md) |
 | **MKV 工具箱** MkvToolkit | MKV 容器层编辑：字幕内封、音轨增删排序、字体附件、章节标题，支持队列/历史回滚 | — | ✅ 0.1.51 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/mkvtoolkit/README.md) |
+| **音乐播放器** MusicPlayer | 本地音乐库 + 网易云在线：标签/封面/歌词、转码播放、DLNA 投送、App 原生播放与通知栏播控 | — | ✅ 0.9.104 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/musicplayer/README.md) |
 
 > 版本号与 `package.v2.json` / `package.v3.json` 索引保持一致；「—」表示该版本暂无此插件。
 
@@ -187,12 +190,36 @@ V2 版手册：[plugins.v2/zitifenlei/使用手册.md](https://github.com/LXT-A-
 
 ---
 
+### 音乐播放器 MusicPlayer
+
+**V3 0.9.104 · 适用 MoviePilot V3（>= 3.0.0）**
+
+把 MoviePilot 变成日常可用的音乐播放器：扫描本地音乐目录，读取内嵌标签、封面与歌词，也可以登录网易云在线听歌；支持浏览器直出、ffmpeg 转码、DLNA 投送到电视/音箱，并在 MoviePilot App 里使用原生播放、通知栏/锁屏播控与胶囊最小化。
+
+**核心特性**
+
+- **本地音乐库**：多目录扫描、内嵌标签/封面/内嵌歌词、外挂 `cover.jpg` 与 `.lrc`；在线补封面、补歌词（LRCLIB / 网易云 / QQ）与艺人头像。
+- **播放**：浏览器可播格式直出，APE / DSD / ALAC 等由 ffmpeg 转码；队列排序、列表/单曲/随机、淡入淡出、拖动进度、转码缓存上限。
+- **歌词与视觉**：AMLL 逐行/逐字歌词、双语翻译、字号颜色与偏移；黑胶 / 频谱 / VU / 简约四种效果，频谱与 VU 仅本机播放可用。
+- **网易云在线**：扫码 / 短信 / Cookie 登录，每日推荐、我的歌单、搜索、五档音质、我喜欢同步；播放页「更多 → 添加到歌单」可直接收藏。
+- **DLNA 投送**：SSDP 组播 + LAN 单播 + HTTP 描述探测；自动/MP3/AAC/FLAC/WAV 转码、预转码、进度轮询与自动切歌；投送时注册手机通知栏。
+- **App 原生播控**：原生音频后台播放，通知栏/锁屏封面歌词与按钮，胶囊最小化，系统音量双向同步，原生实时频谱（需麦克风权限），播放页防息屏，杀后台恢复队列与进度。
+- **均衡器**：多段调音与预设管理，仅网页播放生效；App 原生播放与投送时自动隐藏入口。
+
+**安装要点**：安装后填写容器内音乐目录，保存启用并点「立即扫描」；APE/DSD 转码依赖镜像内 ffmpeg（可自定义路径）。App 高级播控需要 MoviePilot App v2.0.6+，原生频谱与系统音量需 v2.0.7+，胶囊缓冲态适配 v2.0.10。
+
+> **注意**：手机 App 的频谱/VU 需要允许 MoviePilot **麦克风（录音）权限**，否则没有波形，投送时也不可用；投送找不到设备、能控制没声音、进度/歌词不准等常见问题，见手册「投送（投屏）常见问题」。
+
+📖 **完整手册（配置项 / 使用说明 / FAQ）：** [plugins.v3/musicplayer/README.md](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/musicplayer/README.md)
+
+---
+
 ## 通用说明
 
 ### 依赖安装
 
 - V3 插件在安装时会按插件目录的 `pyproject.toml`（或 `requirements.txt`）自动安装 Python 依赖；安装失败时可到插件「仪表盘 → 依赖」里点「重新安装」。
-- 需要系统工具/外部二进制的插件（字体插件的 7z/unar、MKV 工具箱的 mkvmerge、OpenClash 的 API 等）请参照各自手册的「前置条件」；字体插件与 MKV 工具箱均提供设置页一键安装入口。
+- 需要系统工具/外部二进制的插件（字体插件的 7z/unar、MKV 工具箱的 mkvmerge、音乐播放器的 ffmpeg、OpenClash 的 API 等）请参照各自手册的「前置条件」；字体插件与 MKV 工具箱均提供设置页一键安装入口。
 
 ### 权限与数据
 

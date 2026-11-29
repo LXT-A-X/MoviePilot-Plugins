@@ -1,0 +1,46 @@
+
+.mp-config[data-v-d9daa5dd] {
+  display: flex;
+  flex-direction: column;
+  height: min(860px, calc(100vh - 180px));
+  min-height: 560px;
+  background: #0a0b11;
+}
+.mp-config-bar[data-v-d9daa5dd] {
+  height: 44px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.mp-config-title[data-v-d9daa5dd] {
+  font-size: 13px;
+  font-weight: 700;
+  color: #eef0f6;
+}
+.mp-config-close[data-v-d9daa5dd] {
+  margin-left: auto;
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #9aa1b2;
+  cursor: pointer;
+}
+.mp-config-close[data-v-d9daa5dd]:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #eef0f6;
+}
+.mp-config-body[data-v-d9daa5dd] {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 20px 10px;
+}
+@media (max-width: 760px) {
+.mp-config[data-v-d9daa5dd] { height: calc(100vh - 120px); min-height: 420px;
+}
+.mp-config-body[data-v-d9daa5dd] { padding: 10px 12px 8px;
+}
+}
