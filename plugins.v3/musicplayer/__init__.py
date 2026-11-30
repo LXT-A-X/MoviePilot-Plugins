@@ -69,7 +69,7 @@ class MusicPlayer(_PluginBase):
         "App 原生播放与通知栏/胶囊播控，侧栏全页与插件页弹窗双入口。"
     )
     plugin_icon = "https://raw.githubusercontent.com/LXT-A-X/MoviePilot-Plugins/main/icons/musicplayer.png"
-    plugin_version = "0.9.104"
+    plugin_version = "0.9.105"
     plugin_author = "LXT-A-X"
     plugin_config_prefix = "musicplayer_"
     plugin_order = 120

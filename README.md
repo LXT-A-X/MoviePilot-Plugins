@@ -66,7 +66,7 @@ MoviePilot-Plugins/
 | **字体分类管家** Zitifenlei | 字体归档整理 + ASS 字幕缺字体检查 + 字体子集化内嵌 | ✅ 1.2.24 | ✅ 3.8.3 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/zitifenlei/README.md) · [V2 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v2/zitifenlei/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md) |
 | **OpenClash 控制面板** OpenClashPanel | MoviePilot 内查看/管理 OpenClash·Mihomo：状态、策略组、测速、访问检查、OpenWrt 管理 | — | ✅ 1.12.6 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/openclashpanel/README.md) |
 | **MKV 工具箱** MkvToolkit | MKV 容器层编辑：字幕内封、音轨增删排序、字体附件、章节标题，支持队列/历史回滚 | — | ✅ 0.1.51 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/mkvtoolkit/README.md) |
-| **音乐播放器** MusicPlayer | 本地音乐库 + 网易云在线：标签/封面/歌词、转码播放、DLNA 投送、App 原生播放与通知栏播控 | — | ✅ 0.9.104 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/musicplayer/README.md) |
+| **音乐播放器** MusicPlayer | 本地音乐库 + 网易云在线：标签/封面/歌词、转码播放、DLNA 投送、App 原生播放与通知栏播控 | — | ✅ 0.9.105 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/musicplayer/README.md) |
 
 > 版本号与 `package.v2.json` / `package.v3.json` 索引保持一致；「—」表示该版本暂无此插件。
 
@@ -192,7 +192,7 @@ V2 版手册：[plugins.v2/zitifenlei/使用手册.md](https://github.com/LXT-A-
 
 ### 音乐播放器 MusicPlayer
 
-**V3 0.9.104 · 适用 MoviePilot V3（>= 3.0.0）**
+**V3 0.9.105 · 适用 MoviePilot V3（>= 3.0.0）**
 
 把 MoviePilot 变成日常可用的音乐播放器：扫描本地音乐目录，读取内嵌标签、封面与歌词，也可以登录网易云在线听歌；支持浏览器直出、ffmpeg 转码、DLNA 投送到电视/音箱，并在 MoviePilot App 里使用原生播放、通知栏/锁屏播控与胶囊最小化。
 

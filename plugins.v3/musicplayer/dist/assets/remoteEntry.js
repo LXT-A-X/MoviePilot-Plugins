@@ -3,16 +3,16 @@ const currentImports = {};
       let moduleMap = {
 "./AppPage":()=>{
       dynamicLoadingCss(["MusicLibrary-C7RGUxeF.css","SettingsPanel-Do-TRspq.css"], false, './AppPage');
-      return __federation_import('./__federation_expose_AppPage-DMCdDysB.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
+      return __federation_import('./__federation_expose_AppPage-Cnr_qasw.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
 "./Page":()=>{
       dynamicLoadingCss(["MusicLibrary-C7RGUxeF.css","SettingsPanel-Do-TRspq.css"], false, './Page');
-      return __federation_import('./__federation_expose_Page-Bp3bruDG.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
+      return __federation_import('./__federation_expose_Page-D4IqT3lh.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
 "./Config":()=>{
       dynamicLoadingCss(["__federation_expose_Config-YseK2sJB.css","SettingsPanel-Do-TRspq.css"], false, './Config');
       return __federation_import('./__federation_expose_Config-DmxQulej.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
 "./Dashboard":()=>{
       dynamicLoadingCss(["__federation_expose_Dashboard-DGk3tye2.css"], false, './Dashboard');
-      return __federation_import('./__federation_expose_Dashboard-CTWDiuVY.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},};
+      return __federation_import('./__federation_expose_Dashboard-JuM-vDdP.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},};
       const seen = {};
       const dynamicLoadingCss = (cssFilePaths, dontAppendStylesToHead, exposeItemName) => {
         const metaUrl = import.meta.url;

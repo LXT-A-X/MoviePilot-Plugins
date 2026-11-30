@@ -1,6 +1,6 @@
 [project]
 name = "musicplayer"
-version = "0.9.104"
+version = "0.9.105"
 description = "MoviePilot V3 音乐播放器插件：本地音乐库 + 网易云在线 + DLNA 投送"
 requires-python = ">=3.10"
 dependencies = [

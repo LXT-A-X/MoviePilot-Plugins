@@ -458,36 +458,6 @@ async function playNative(track, resumeAt = 0) {
 }
 
 /**
- * 原生播放的快速淡出后执行动作（用于状态栏/锁屏的上一首、下一首）。
- * 原生音频在宿主解码，Web Audio 的淡出管不到它，只能按帧下发 setVolume。
- */
-function nativeFadeThen(action) {
-  if (!nativeActive) {
-    action()
-    return
-  }
-  const total = fadeMs(0.2) || 120
-  const startVolume = Math.min(1, Math.max(0, Number(volume.value) || 0))
-  const steps = Math.max(3, Math.round(total / 40))
-  let step = 0
-  const tick = () => {
-    step += 1
-    const ratio = 1 - step / steps
-    nativeSetVolume(startVolume * Math.max(0, ratio)).catch(() => {})
-    if (step < steps) {
-      setTimeout(tick, total / steps)
-      return
-    }
-    action()
-    // 切歌后 playNative 会按 volume 重新下发音量；这里兜底一次防止停在中途
-    setTimeout(() => {
-      if (nativeActive) nativeSetVolume(startVolume).catch(() => {})
-    }, 400)
-  }
-  tick()
-}
-
-/**
  * App 容器里注入 hostSdk 并绑定进度 / 状态 / 锁屏遥控事件。
  * 返回是否具备原生播放能力；Web 端调用无副作用。
  */
@@ -589,9 +559,10 @@ export function initNativeAudio(hostSdk) {  setHostSdk(hostSdk)
     // 投送时通知栏/锁屏的按钮要交给 DLNA 设备，不能落到本机播放内核
     if (command === 'next' || command === 'previous') {
       if (castHandled(command === 'next' ? 'next' : 'prev')) return
-      // 状态栏/锁屏的上下首以前直接调原生切歌，是硬切；这里先快速淡出再切，
-      // 和插件内上一首/下一首相位一致
-      nativeFadeThen(() => (command === 'next' ? next() : prev()))
+      // 直接切歌，不能先走音量淡出：App 退到后台/锁屏后 WebView 的 setTimeout
+      // 会被系统节流，之前的淡出链要等很久才执行完，表现为「通知栏切歌没反应」
+      if (command === 'next') next()
+      else prev()
     } else if (command === 'togglePlayPause') {
       if (castHandled(playing.value ? 'pause' : 'play')) return
       toggle()
@@ -722,6 +693,8 @@ let pluginApi = null
 /** 组件挂载时注入宿主 axios 实例，用来刷新过期的音频流地址。 */
 export function setPluginApi(api) {
   pluginApi = api || null
+  // 队列刚从本地恢复时票可能已经过期，先把下一首的地址换好
+  prefetchUpcomingStreamUrl()
 }
 
 /**
@@ -761,6 +734,17 @@ async function refreshTrackStreamUrl(track) {
   } catch {
     return false
   }
+}
+
+/**
+ * 提前把下一首的过期流地址换掉。
+ * 后台自动切歌时如果才开始换票，手机休眠/网络省电会让下一首迟迟起不来。
+ */
+function prefetchUpcomingStreamUrl() {
+  if (queue.value.length < 2) return
+  const nextTrack = queue.value[(currentIndex.value + 1) % queue.value.length]
+  if (!nextTrack?.id || !streamUrlExpired(nextTrack.stream_url)) return
+  refreshTrackStreamUrl(nextTrack)
 }
 
 /**
@@ -1305,7 +1289,10 @@ export async function play() {
   // App 容器里有原生音频能力就交给原生，Web 端继续走 <audio>
   if (hasNativeAudio()) {
     const ok = await playNative(track, resumeAt)
-    if (ok) return true
+    if (ok) {
+      prefetchUpcomingStreamUrl()
+      return true
+    }
     // 原生通道不可用（宿主会话失效 / 旧版本）时回落到网页播放，而不是直接报错
     nativeActive = false
     nativePlaying.value = false
@@ -1358,6 +1345,7 @@ export async function play() {
   }
   clearStallWatch()
   await fadeTo(1, fadeMs())
+  prefetchUpcomingStreamUrl()
   return true
 }
 

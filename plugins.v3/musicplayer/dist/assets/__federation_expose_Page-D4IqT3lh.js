@@ -1,5 +1,5 @@
 import { importShared } from './__federation_fn_import-JrT3xvdd.js';
-import { M as MusicLibrary } from './MusicLibrary-DzPMg98w.js';
+import { M as MusicLibrary } from './MusicLibrary-Bnkg_NMd.js';
 
 const {openBlock:_openBlock,createBlock:_createBlock} = await importShared('vue');
 
