@@ -1195,10 +1195,9 @@ onMounted(async () => { await ensureServer(); await runWash(); await load() })
               <div class="mp-field"><div class="mp-box"><Icon name="hdr"/><select v-model="subForm.effect"><option value="">全部</option><option value="DolbyVision">杜比视界</option><option value="Atmos">杜比全景声</option><option value="HDR">HDR</option><option value="SDR">SDR</option></select></div><div class="mp-hint">订阅资源特效</div></div>
             </div>
             <div class="mp-grid-2">
-              <div class="mp-field"><div class="mp-box"><Icon name="lang"/><select v-model="subForm.site"><option value="">跟随系统</option><option value="1">观众</option><option value="2">馒头</option><option value="3">红叶</option><option value="4">听听</option></select></div><div class="mp-hint">订阅站点范围</div></div>
               <div class="mp-field"><div class="mp-box"><Icon name="download"/><select v-model="subForm.downloader"><option value="">默认</option><option value="1">下载器1</option><option value="2">下载器2</option></select></div><div class="mp-hint">下载器</div></div>
             </div>
-            <div class="mp-field"><div class="mp-box"><Icon name="folder"/><input v-model="subForm.save_path" type="text" placeholder="/video/pt做种入库/"></div><div class="mp-hint">指定保存路径，留空自动使用下载目录</div></div>
+            <div class="mp-field"><div class="mp-box"><Icon name="folder"/><input v-model="subForm.save_path" type="text" placeholder="/media/movies/"></div><div class="mp-hint">指定保存路径，留空自动使用下载目录</div></div>
             <div class="mp-switch"><div><b>全量洗版</b><span>只下载覆盖全集的整包资源，不按单集拆包</span></div><button class="switch" :class="{ on: subForm.best_version_full }" @click="subForm.best_version_full = !subForm.best_version_full"></button></div>
             <div class="mp-switch"><div><b>使用 IMDb 搜索</b><span>开启后使用 IMDbID 精确搜索资源</span></div><button class="switch" :class="{ on: subForm.search_imdbid }" @click="subForm.search_imdbid = !subForm.search_imdbid"></button></div>
           </div>

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "moviepilot-embyfileparam"
-version = "2.9.7"
+version = "2.9.8"
 description = "Emby 文件参数提取：扫描媒体库技术参数，季内聚合偏离点名，规则评分洗版队列（MoviePilot V3）"
 requires-python = ">=3.10"
 dependencies = [

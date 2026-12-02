@@ -1,11 +1,11 @@
 import { importShared } from './__federation_fn_import-JrT3xvdd.js';
-import { A as AppFrame } from './AppFrame-DTwS7Qoo.js';
+import { A as AppFrame } from './AppFrame-BEfPAw1e.js';
 
 const {openBlock:_openBlock,createBlock:_createBlock} = await importShared('vue');
 
 
 const _sfc_main = {
-  __name: 'Config',
+  __name: 'Page',
   props: {
   api: { type: Object, default: () => ({}) },
   nativeSubscribe: { type: Function, default: null },

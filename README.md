@@ -65,7 +65,7 @@ MoviePilot-Plugins/
 | --- | --- | --- | --- | --- |
 | **字幕字体代理** FontInAssProxy | 反代 Emby/Jellyfin 字幕流，实时子集化字体并内嵌进 ASS | — | ✅ 3.1.2 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/fontinassproxy/README.md) |
 | **Emby 演职人员中文化** EmbyPeopleLocalize | 用 LLM 把 Emby 演职人员姓名与角色名翻译成简体中文并写回 nfo | ✅ 1.3.11 | ✅ 4.7.13 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embypeoplelocalize/README.md) |
-| **Emby 文件参数提取** EmbyFileParam | 扫描 Emby 媒体文件技术参数，季内聚合偏离点名，按洗版规则生成清单并逐季订阅 | — | ✅ 2.9.7 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embyfileparam/README.md) |
+| **Emby 文件参数提取** EmbyFileParam | 扫描 Emby 媒体文件技术参数，季内聚合偏离点名，按洗版规则生成清单并逐季订阅 | — | ✅ 2.9.8 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embyfileparam/README.md) |
 | **字体分类管家** Zitifenlei | 字体归档整理 + ASS 字幕缺字体检查 + 字体子集化内嵌 | ✅ 1.2.24 | ✅ 3.8.3 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/zitifenlei/README.md) · [V2 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v2/zitifenlei/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md) |
 | **OpenClash 控制面板** OpenClashPanel | MoviePilot 内查看/管理 OpenClash·Mihomo：状态、策略组、测速、访问检查、OpenWrt 管理 | — | ✅ 1.12.6 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/openclashpanel/README.md) |
 | **MKV 工具箱** MkvToolkit | MKV 容器层编辑：字幕内封、音轨增删排序、字体附件、章节标题，支持队列/历史回滚 | — | ✅ 0.1.51 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/mkvtoolkit/README.md) |
@@ -125,7 +125,7 @@ V2 版安装 `plugins.v2/embypeoplelocalize` 对应版本，功能相近，设�
 
 ### Emby 文件参数提取 EmbyFileParam
 
-**V3 2.9.7 · 适用 MoviePilot V3**
+**V3 2.9.8 · 适用 MoviePilot V3**
 
 扫描 Emby 媒体库中每个文件的技术参数（编码 / 分辨率 / HDR / 音轨 / 字幕 / 附件），按季聚合对比找出偏离季内主流配置的条目，按洗版规则生成需洗清单；剧集按异常季逐季订阅（MoviePilot 只支持按季订阅），并记录洗版等待。
 
@@ -140,6 +140,8 @@ V2 版安装 `plugins.v2/embypeoplelocalize` 对应版本，功能相近，设�
 - **可视化**：仪表盘需洗海报墙、任务状态与扫描进度；媒体库单集参数详情、音轨 / 字幕 / 附件明细。
 
 **安装要点**：先在 MoviePilot 中接入 Emby——插件会自动识别 MP 已配置的 Emby 服务，无需另填地址 / API Key；到插件设置页勾选要扫描的媒体库并保存启用（未勾选无法扫描）；再到仪表盘「快速操作」执行一次全量扫描；最后在媒体库页点「洗版规则」按库配置目标。
+
+📖 **完整手册（配置项 / 接口 / FAQ）：** [plugins.v3/embyfileparam/README.md](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embyfileparam/README.md)
 
 ---
 

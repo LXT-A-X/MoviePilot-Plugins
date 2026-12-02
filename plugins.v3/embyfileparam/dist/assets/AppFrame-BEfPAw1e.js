@@ -1193,34 +1193,32 @@ const _hoisted_177 = { class: "mp-field" };
 const _hoisted_178 = { class: "mp-box" };
 const _hoisted_179 = { class: "mp-field" };
 const _hoisted_180 = { class: "mp-box" };
-const _hoisted_181 = { class: "mp-field" };
-const _hoisted_182 = { class: "mp-box" };
-const _hoisted_183 = { class: "mp-switch" };
-const _hoisted_184 = { class: "mp-switch" };
-const _hoisted_185 = {
+const _hoisted_181 = { class: "mp-switch" };
+const _hoisted_182 = { class: "mp-switch" };
+const _hoisted_183 = {
   key: 1,
   class: "mp-body"
 };
-const _hoisted_186 = { class: "mp-grid-2" };
+const _hoisted_184 = { class: "mp-grid-2" };
+const _hoisted_185 = { class: "mp-field" };
+const _hoisted_186 = { class: "mp-textarea" };
 const _hoisted_187 = { class: "mp-field" };
 const _hoisted_188 = { class: "mp-textarea" };
 const _hoisted_189 = { class: "mp-field" };
-const _hoisted_190 = { class: "mp-textarea" };
-const _hoisted_191 = { class: "mp-field" };
-const _hoisted_192 = { class: "mp-box" };
-const _hoisted_193 = ["value"];
-const _hoisted_194 = { class: "mp-grid-3" };
+const _hoisted_190 = { class: "mp-box" };
+const _hoisted_191 = ["value"];
+const _hoisted_192 = { class: "mp-grid-3" };
+const _hoisted_193 = { class: "mp-field" };
+const _hoisted_194 = { class: "mp-box" };
 const _hoisted_195 = { class: "mp-field" };
 const _hoisted_196 = { class: "mp-box" };
-const _hoisted_197 = { class: "mp-field" };
-const _hoisted_198 = { class: "mp-box" };
-const _hoisted_199 = ["value"];
+const _hoisted_197 = ["value"];
+const _hoisted_198 = { class: "mp-field" };
+const _hoisted_199 = { class: "mp-box" };
 const _hoisted_200 = { class: "mp-field" };
-const _hoisted_201 = { class: "mp-box" };
-const _hoisted_202 = { class: "mp-field" };
-const _hoisted_203 = { class: "mp-textarea" };
-const _hoisted_204 = { class: "modal-foot" };
-const _hoisted_205 = ["disabled"];
+const _hoisted_201 = { class: "mp-textarea" };
+const _hoisted_202 = { class: "modal-foot" };
+const _hoisted_203 = ["disabled"];
 
 const {computed: computed$3,onMounted: onMounted$3,ref: ref$3} = await importShared('vue');
 
@@ -2006,7 +2004,7 @@ return (_ctx, _cache) => {
           onClick: openLibRules
         }, [
           _createVNode(_sfc_main$8, { name: "target" }),
-          _cache[74] || (_cache[74] = _createTextVNode$2("洗版规则", -1))
+          _cache[73] || (_cache[73] = _createTextVNode$2("洗版规则", -1))
         ]),
         _createElementVNode$3("button", {
           class: "scan-btn",
@@ -2014,14 +2012,14 @@ return (_ctx, _cache) => {
           onClick: startScan
         }, [
           _createVNode(_sfc_main$8, { name: "scan" }),
-          _cache[75] || (_cache[75] = _createTextVNode$2("扫描", -1))
+          _cache[74] || (_cache[74] = _createTextVNode$2("扫描", -1))
         ], 8, _hoisted_4$3),
         _createElementVNode$3("button", {
           class: "mini-select",
           onClick: clearDatabase
         }, [
           _createVNode(_sfc_main$8, { name: "refresh" }),
-          _cache[76] || (_cache[76] = _createTextVNode$2("重置库", -1))
+          _cache[75] || (_cache[75] = _createTextVNode$2("重置库", -1))
         ]),
         _createElementVNode$3("div", {
           class: "icon-btn",
@@ -2067,7 +2065,7 @@ return (_ctx, _cache) => {
           (filterOpen.value)
             ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_11$3, [
                 _createElementVNode$3("div", _hoisted_12$3, [
-                  _cache[77] || (_cache[77] = _createElementVNode$3("span", { class: "fp-label" }, "类型", -1)),
+                  _cache[76] || (_cache[76] = _createElementVNode$3("span", { class: "fp-label" }, "类型", -1)),
                   _createElementVNode$3("button", {
                     class: _normalizeClass$3(["fp-chip", { on: !typeFilter.value }]),
                     onClick: _cache[3] || (_cache[3] = $event => (typeFilter.value = ''))
@@ -2082,7 +2080,7 @@ return (_ctx, _cache) => {
                   }, "剧集", 2)
                 ]),
                 _createElementVNode$3("div", _hoisted_13$3, [
-                  _cache[78] || (_cache[78] = _createElementVNode$3("span", { class: "fp-label" }, "状态", -1)),
+                  _cache[77] || (_cache[77] = _createElementVNode$3("span", { class: "fp-label" }, "状态", -1)),
                   _createElementVNode$3("button", {
                     class: _normalizeClass$3(["fp-chip", { on: statusFilter.value === 'all' }]),
                     onClick: _cache[6] || (_cache[6] = $event => (statusFilter.value = 'all'))
@@ -2159,7 +2157,7 @@ return (_ctx, _cache) => {
                       alt: ""
                     }, null, 8, _hoisted_26))
                   : _createCommentVNode$3("", true),
-                _cache[79] || (_cache[79] = _createElementVNode$3("div", { class: "hero-shade" }, null, -1)),
+                _cache[78] || (_cache[78] = _createElementVNode$3("div", { class: "hero-shade" }, null, -1)),
                 _createElementVNode$3("div", _hoisted_27, [
                   _createElementVNode$3("div", _hoisted_28, [
                     (poster.value)
@@ -2193,7 +2191,7 @@ return (_ctx, _cache) => {
               ]),
               (selected.value.type === 'Movie' && versionSource.value.length > 1)
                 ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_35, [
-                    _cache[80] || (_cache[80] = _createElementVNode$3("span", { class: "ver-label" }, "版本", -1)),
+                    _cache[79] || (_cache[79] = _createElementVNode$3("span", { class: "ver-label" }, "版本", -1)),
                     (_openBlock$3(true), _createElementBlock$3(_Fragment$3, null, _renderList$3(versionSource.value, (v, i) => {
                       return (_openBlock$3(), _createElementBlock$3("button", {
                         key: i,
@@ -2201,7 +2199,7 @@ return (_ctx, _cache) => {
                         onClick: $event => (versionIdx.value = i)
                       }, _toDisplayString$3(v.name || '版本 ' + (i + 1)) + " · " + _toDisplayString$3(resOf(v)) + " · " + _toDisplayString$3(fmtSize(sizeOf(v))), 11, _hoisted_36))
                     }), 128)),
-                    _cache[81] || (_cache[81] = _createElementVNode$3("span", { class: "ver-hint" }, "切换后参数联动", -1))
+                    _cache[80] || (_cache[80] = _createElementVNode$3("span", { class: "ver-hint" }, "切换后参数联动", -1))
                   ]))
                 : _createCommentVNode$3("", true),
               _createElementVNode$3("div", _hoisted_37, [
@@ -2209,7 +2207,7 @@ return (_ctx, _cache) => {
                   class: _normalizeClass$3(["status-bar", status.value.cls])
                 }, [
                   _createElementVNode$3("span", _hoisted_38, [
-                    _cache[82] || (_cache[82] = _createElementVNode$3("i", { class: "status-dot" }, null, -1)),
+                    _cache[81] || (_cache[81] = _createElementVNode$3("i", { class: "status-dot" }, null, -1)),
                     _createTextVNode$2(_toDisplayString$3(status.value.label), 1)
                   ]),
                   (isBad(selected.value))
@@ -2239,7 +2237,7 @@ return (_ctx, _cache) => {
                   ])
                 ], 2),
                 _createElementVNode$3("div", _hoisted_42, [
-                  _cache[83] || (_cache[83] = _createElementVNode$3("b", null, "目标规则", -1)),
+                  _cache[82] || (_cache[82] = _createElementVNode$3("b", null, "目标规则", -1)),
                   (_openBlock$3(true), _createElementBlock$3(_Fragment$3, null, _renderList$3(targetChips.value, (c) => {
                     return (_openBlock$3(), _createElementBlock$3("span", {
                       key: c.label,
@@ -2259,7 +2257,7 @@ return (_ctx, _cache) => {
                 (selected.value.type === 'Movie' && currentVersion.value)
                   ? (_openBlock$3(), _createElementBlock$3(_Fragment$3, { key: 0 }, [
                       _createElementVNode$3("div", _hoisted_45, [
-                        _cache[84] || (_cache[84] = _createElementVNode$3("div", { class: "card-head" }, [
+                        _cache[83] || (_cache[83] = _createElementVNode$3("div", { class: "card-head" }, [
                           _createElementVNode$3("div", { class: "card-title" }, [
                             _createElementVNode$3("span", { class: "bar" }),
                             _createTextVNode$2("视频参数")
@@ -2301,7 +2299,7 @@ return (_ctx, _cache) => {
                       ]),
                       _createElementVNode$3("div", _hoisted_51, [
                         _createElementVNode$3("div", _hoisted_52, [
-                          _cache[85] || (_cache[85] = _createElementVNode$3("div", { class: "card-title" }, [
+                          _cache[84] || (_cache[84] = _createElementVNode$3("div", { class: "card-title" }, [
                             _createElementVNode$3("span", { class: "bar" }),
                             _createTextVNode$2("音轨 / 字幕 / 附件")
                           ], -1)),
@@ -2323,7 +2321,7 @@ return (_ctx, _cache) => {
                   : (selected.value.type === 'Series')
                     ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_56, [
                         _createElementVNode$3("div", _hoisted_57, [
-                          _cache[86] || (_cache[86] = _createElementVNode$3("div", { class: "card-title" }, [
+                          _cache[85] || (_cache[85] = _createElementVNode$3("div", { class: "card-title" }, [
                             _createElementVNode$3("span", { class: "bar" }),
                             _createTextVNode$2("剧集明细")
                           ], -1)),
@@ -2371,7 +2369,7 @@ return (_ctx, _cache) => {
                         (epFilterOpen.value)
                           ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_64, [
                               _createElementVNode$3("div", _hoisted_65, [
-                                _cache[87] || (_cache[87] = _createElementVNode$3("span", { class: "fp-label" }, "状态", -1)),
+                                _cache[86] || (_cache[86] = _createElementVNode$3("span", { class: "fp-label" }, "状态", -1)),
                                 _createElementVNode$3("button", {
                                   class: _normalizeClass$3(["fp-chip", { on: epFilter.value === 'all' }]),
                                   onClick: _cache[16] || (_cache[16] = $event => (epFilter.value = 'all'))
@@ -2420,7 +2418,7 @@ return (_ctx, _cache) => {
                               (expandedEp.value === ep.id)
                                 ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_79, [
                                     _createElementVNode$3("div", _hoisted_80, [
-                                      _cache[88] || (_cache[88] = _createElementVNode$3("div", { class: "card-head" }, [
+                                      _cache[87] || (_cache[87] = _createElementVNode$3("div", { class: "card-head" }, [
                                         _createElementVNode$3("div", { class: "card-title" }, [
                                           _createElementVNode$3("span", { class: "bar" }),
                                           _createTextVNode$2("视频参数")
@@ -2462,7 +2460,7 @@ return (_ctx, _cache) => {
                                     ]),
                                     _createElementVNode$3("div", _hoisted_86, [
                                       _createElementVNode$3("div", _hoisted_87, [
-                                        _cache[89] || (_cache[89] = _createElementVNode$3("div", { class: "card-title" }, [
+                                        _cache[88] || (_cache[88] = _createElementVNode$3("div", { class: "card-title" }, [
                                           _createElementVNode$3("span", { class: "bar" }),
                                           _createTextVNode$2("音轨 / 字幕 / 附件")
                                         ], -1)),
@@ -2497,7 +2495,7 @@ return (_ctx, _cache) => {
             _createElementVNode$3("div", _hoisted_93, [
               _createElementVNode$3("div", null, [
                 _createElementVNode$3("div", _hoisted_94, "第 " + _toDisplayString$3(epDetail.value.episode_no) + " 集 " + _toDisplayString$3(epDetail.value.title || ''), 1),
-                _cache[90] || (_cache[90] = _createElementVNode$3("div", { class: "modal-sub" }, "单集参数", -1))
+                _cache[89] || (_cache[89] = _createElementVNode$3("div", { class: "modal-sub" }, "单集参数", -1))
               ]),
               _createElementVNode$3("button", {
                 class: "modal-x",
@@ -2559,7 +2557,7 @@ return (_ctx, _cache) => {
         }, [
           _createElementVNode$3("div", _hoisted_102, [
             _createElementVNode$3("div", _hoisted_103, [
-              _cache[91] || (_cache[91] = _createElementVNode$3("div", null, [
+              _cache[90] || (_cache[90] = _createElementVNode$3("div", null, [
                 _createElementVNode$3("div", { class: "modal-title" }, "洗版规则"),
                 _createElementVNode$3("div", { class: "modal-sub" }, "每个库单独保存 · 参数 / 文件名二选一")
               ], -1)),
@@ -2570,7 +2568,7 @@ return (_ctx, _cache) => {
             ]),
             _createElementVNode$3("div", _hoisted_104, [
               _createElementVNode$3("div", _hoisted_105, [
-                _cache[92] || (_cache[92] = _createElementVNode$3("span", { class: "scope-label" }, "媒体库", -1)),
+                _cache[91] || (_cache[91] = _createElementVNode$3("span", { class: "scope-label" }, "媒体库", -1)),
                 _createElementVNode$3("div", _hoisted_106, [
                   (_openBlock$3(true), _createElementBlock$3(_Fragment$3, null, _renderList$3(libraryOptions.value, (name) => {
                     return (_openBlock$3(), _createElementBlock$3("button", {
@@ -2580,13 +2578,13 @@ return (_ctx, _cache) => {
                     }, _toDisplayString$3(name), 11, _hoisted_107))
                   }), 128))
                 ]),
-                _cache[93] || (_cache[93] = _createElementVNode$3("span", { class: "scope-hint" }, "每库单独保存", -1))
+                _cache[92] || (_cache[92] = _createElementVNode$3("span", { class: "scope-hint" }, "每库单独保存", -1))
               ]),
               (!activeLib.value)
                 ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_108, "暂无媒体库"))
                 : (_openBlock$3(), _createElementBlock$3(_Fragment$3, { key: 1 }, [
                     _createElementVNode$3("div", _hoisted_109, [
-                      _cache[94] || (_cache[94] = _createElementVNode$3("div", { class: "mp-section-title" }, [
+                      _cache[93] || (_cache[93] = _createElementVNode$3("div", { class: "mp-section-title" }, [
                         _createTextVNode$2("筛选方式"),
                         _createElementVNode$3("span", null, "二选一")
                       ], -1)),
@@ -2605,7 +2603,7 @@ return (_ctx, _cache) => {
                       ? (_openBlock$3(), _createElementBlock$3(_Fragment$3, { key: 0 }, [
                           _createElementVNode$3("div", _hoisted_111, [
                             _createElementVNode$3("div", _hoisted_112, [
-                              _cache[95] || (_cache[95] = _createElementVNode$3("label", null, "包含（关键字 / 正则）", -1)),
+                              _cache[94] || (_cache[94] = _createElementVNode$3("label", null, "包含（关键字 / 正则）", -1)),
                               _withDirectives$1(_createElementVNode$3("input", {
                                 "onUpdate:modelValue": _cache[23] || (_cache[23] = $event => ((ruleDraft.value.fileInclude) = $event)),
                                 placeholder: "如 2160p|HDR"
@@ -2614,7 +2612,7 @@ return (_ctx, _cache) => {
                               ])
                             ]),
                             _createElementVNode$3("div", _hoisted_113, [
-                              _cache[96] || (_cache[96] = _createElementVNode$3("label", null, "排除（关键字 / 正则）", -1)),
+                              _cache[95] || (_cache[95] = _createElementVNode$3("label", null, "排除（关键字 / 正则）", -1)),
                               _withDirectives$1(_createElementVNode$3("input", {
                                 "onUpdate:modelValue": _cache[24] || (_cache[24] = $event => ((ruleDraft.value.fileExclude) = $event)),
                                 placeholder: "如 CAM|TS"
@@ -2623,7 +2621,7 @@ return (_ctx, _cache) => {
                               ])
                             ]),
                             _createElementVNode$3("div", _hoisted_114, [
-                              _cache[97] || (_cache[97] = _createElementVNode$3("label", null, "扩展名", -1)),
+                              _cache[96] || (_cache[96] = _createElementVNode$3("label", null, "扩展名", -1)),
                               _withDirectives$1(_createElementVNode$3("input", {
                                 "onUpdate:modelValue": _cache[25] || (_cache[25] = $event => ((ruleDraft.value.fileExt) = $event)),
                                 placeholder: "如 mkv|mp4"
@@ -2632,7 +2630,7 @@ return (_ctx, _cache) => {
                               ])
                             ]),
                             _createElementVNode$3("div", _hoisted_115, [
-                              _cache[98] || (_cache[98] = _createElementVNode$3("label", null, "完整文件名正则（可选）", -1)),
+                              _cache[97] || (_cache[97] = _createElementVNode$3("label", null, "完整文件名正则（可选）", -1)),
                               _withDirectives$1(_createElementVNode$3("input", {
                                 "onUpdate:modelValue": _cache[26] || (_cache[26] = $event => ((ruleDraft.value.fileRegex) = $event)),
                                 placeholder: "如 ^\\[.*\\]"
@@ -2641,11 +2639,11 @@ return (_ctx, _cache) => {
                               ])
                             ])
                           ]),
-                          _cache[99] || (_cache[99] = _createElementVNode$3("div", { class: "v5-hint" }, "参考 MP 命名识别：按包含 / 排除 / 扩展名 / 正则筛出需要洗版的条目", -1))
+                          _cache[98] || (_cache[98] = _createElementVNode$3("div", { class: "v5-hint" }, "参考 MP 命名识别：按包含 / 排除 / 扩展名 / 正则筛出需要洗版的条目", -1))
                         ], 64))
                       : (_openBlock$3(), _createElementBlock$3(_Fragment$3, { key: 1 }, [
                           _createElementVNode$3("div", _hoisted_116, [
-                            _cache[100] || (_cache[100] = _createElementVNode$3("div", { class: "mp-section-title" }, [
+                            _cache[99] || (_cache[99] = _createElementVNode$3("div", { class: "mp-section-title" }, [
                               _createTextVNode$2("目标来源"),
                               _createElementVNode$3("span", null, "二选一")
                             ], -1)),
@@ -2663,13 +2661,13 @@ return (_ctx, _cache) => {
                           (activeLibCfg.value.mode === 'mp')
                             ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_118, [
                                 _createElementVNode$3("div", _hoisted_119, [
-                                  _cache[102] || (_cache[102] = _createElementVNode$3("label", null, "MP 规则组（默认使用优先级第 1 筛选）", -1)),
+                                  _cache[101] || (_cache[101] = _createElementVNode$3("label", null, "MP 规则组（默认使用优先级第 1 筛选）", -1)),
                                   _createElementVNode$3("div", _hoisted_120, [
                                     _createVNode(_sfc_main$8, { name: "target" }),
                                     _withDirectives$1(_createElementVNode$3("select", {
                                       "onUpdate:modelValue": _cache[29] || (_cache[29] = $event => ((activeLibCfg.value.rule) = $event))
                                     }, [
-                                      _cache[101] || (_cache[101] = _createElementVNode$3("option", { value: "" }, "跟随全局", -1)),
+                                      _cache[100] || (_cache[100] = _createElementVNode$3("option", { value: "" }, "跟随全局", -1)),
                                       (_openBlock$3(true), _createElementBlock$3(_Fragment$3, null, _renderList$3(ruleOptions.value, (o) => {
                                         return (_openBlock$3(), _createElementBlock$3("option", {
                                           key: o.value,
@@ -2684,14 +2682,14 @@ return (_ctx, _cache) => {
                               ]))
                             : (_openBlock$3(), _createElementBlock$3("div", _hoisted_122, [
                                 _createElementVNode$3("div", _hoisted_123, [
-                                  _cache[103] || (_cache[103] = _createElementVNode$3("label", null, "分辨率（可自定义）", -1)),
+                                  _cache[102] || (_cache[102] = _createElementVNode$3("label", null, "分辨率（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpResList",
                                     "onUpdate:modelValue": _cache[30] || (_cache[30] = $event => ((ruleDraft.value.resolution) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.resolution]
                                   ]),
-                                  _cache[104] || (_cache[104] = _createElementVNode$3("datalist", { id: "efpResList" }, [
+                                  _cache[103] || (_cache[103] = _createElementVNode$3("datalist", { id: "efpResList" }, [
                                     _createElementVNode$3("option", null, "不限"),
                                     _createElementVNode$3("option", null, "2160p"),
                                     _createElementVNode$3("option", null, "1080p"),
@@ -2700,14 +2698,14 @@ return (_ctx, _cache) => {
                                   ], -1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_124, [
-                                  _cache[105] || (_cache[105] = _createElementVNode$3("label", null, "帧率（可自定义）", -1)),
+                                  _cache[104] || (_cache[104] = _createElementVNode$3("label", null, "帧率（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpFpsList",
                                     "onUpdate:modelValue": _cache[31] || (_cache[31] = $event => ((ruleDraft.value.fps) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.fps]
                                   ]),
-                                  _cache[106] || (_cache[106] = _createElementVNode$3("datalist", { id: "efpFpsList" }, [
+                                  _cache[105] || (_cache[105] = _createElementVNode$3("datalist", { id: "efpFpsList" }, [
                                     _createElementVNode$3("option", null, "23.976"),
                                     _createElementVNode$3("option", null, "24"),
                                     _createElementVNode$3("option", null, "25"),
@@ -2718,14 +2716,14 @@ return (_ctx, _cache) => {
                                   ], -1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_125, [
-                                  _cache[107] || (_cache[107] = _createElementVNode$3("label", null, "动态范围（可自定义）", -1)),
+                                  _cache[106] || (_cache[106] = _createElementVNode$3("label", null, "动态范围（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpHdrList",
                                     "onUpdate:modelValue": _cache[32] || (_cache[32] = $event => ((ruleDraft.value.hdr) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.hdr]
                                   ]),
-                                  _cache[108] || (_cache[108] = _createElementVNode$3("datalist", { id: "efpHdrList" }, [
+                                  _cache[107] || (_cache[107] = _createElementVNode$3("datalist", { id: "efpHdrList" }, [
                                     _createElementVNode$3("option", null, "不限"),
                                     _createElementVNode$3("option", null, "SDR"),
                                     _createElementVNode$3("option", null, "HDR10"),
@@ -2735,24 +2733,24 @@ return (_ctx, _cache) => {
                                   ], -1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_126, [
-                                  _cache[109] || (_cache[109] = _createElementVNode$3("label", null, "音轨编码（可自定义）", -1)),
+                                  _cache[108] || (_cache[108] = _createElementVNode$3("label", null, "音轨编码（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpAudioCodecList",
                                     "onUpdate:modelValue": _cache[33] || (_cache[33] = $event => ((ruleDraft.value.audioCodec) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.audioCodec]
                                   ]),
-                                  _cache[110] || (_cache[110] = _createStaticVNode("<datalist id=\"efpAudioCodecList\" data-v-c9a56671><option data-v-c9a56671>不限</option><option data-v-c9a56671>AAC</option><option data-v-c9a56671>AC3</option><option data-v-c9a56671>EAC3</option><option data-v-c9a56671>DTS</option><option data-v-c9a56671>DTS-HD</option><option data-v-c9a56671>DTS:X</option><option data-v-c9a56671>TrueHD</option><option data-v-c9a56671>Atmos</option><option data-v-c9a56671>FLAC</option><option data-v-c9a56671>LPCM</option><option data-v-c9a56671>Opus</option></datalist>", 1))
+                                  _cache[109] || (_cache[109] = _createStaticVNode("<datalist id=\"efpAudioCodecList\" data-v-044de270><option data-v-044de270>不限</option><option data-v-044de270>AAC</option><option data-v-044de270>AC3</option><option data-v-044de270>EAC3</option><option data-v-044de270>DTS</option><option data-v-044de270>DTS-HD</option><option data-v-044de270>DTS:X</option><option data-v-044de270>TrueHD</option><option data-v-044de270>Atmos</option><option data-v-044de270>FLAC</option><option data-v-044de270>LPCM</option><option data-v-044de270>Opus</option></datalist>", 1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_127, [
-                                  _cache[111] || (_cache[111] = _createElementVNode$3("label", null, "最低码率 Mbps（可自定义）", -1)),
+                                  _cache[110] || (_cache[110] = _createElementVNode$3("label", null, "最低码率 Mbps（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpRateList",
                                     "onUpdate:modelValue": _cache[34] || (_cache[34] = $event => ((ruleDraft.value.minBitrate) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.minBitrate]
                                   ]),
-                                  _cache[112] || (_cache[112] = _createElementVNode$3("datalist", { id: "efpRateList" }, [
+                                  _cache[111] || (_cache[111] = _createElementVNode$3("datalist", { id: "efpRateList" }, [
                                     _createElementVNode$3("option", null, "5"),
                                     _createElementVNode$3("option", null, "10"),
                                     _createElementVNode$3("option", null, "20"),
@@ -2761,27 +2759,27 @@ return (_ctx, _cache) => {
                                   ], -1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_128, [
-                                  _cache[113] || (_cache[113] = _createElementVNode$3("label", null, "中文字幕（可自定义）", -1)),
+                                  _cache[112] || (_cache[112] = _createElementVNode$3("label", null, "中文字幕（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpZhList",
                                     "onUpdate:modelValue": _cache[35] || (_cache[35] = $event => ((ruleDraft.value.zhSub) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.zhSub]
                                   ]),
-                                  _cache[114] || (_cache[114] = _createElementVNode$3("datalist", { id: "efpZhList" }, [
+                                  _cache[113] || (_cache[113] = _createElementVNode$3("datalist", { id: "efpZhList" }, [
                                     _createElementVNode$3("option", null, "不限"),
                                     _createElementVNode$3("option", null, "必须")
                                   ], -1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_129, [
-                                  _cache[115] || (_cache[115] = _createElementVNode$3("label", null, "字幕格式（可自定义）", -1)),
+                                  _cache[114] || (_cache[114] = _createElementVNode$3("label", null, "字幕格式（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpSubFormatList",
                                     "onUpdate:modelValue": _cache[36] || (_cache[36] = $event => ((ruleDraft.value.subFormat) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.subFormat]
                                   ]),
-                                  _cache[116] || (_cache[116] = _createElementVNode$3("datalist", { id: "efpSubFormatList" }, [
+                                  _cache[115] || (_cache[115] = _createElementVNode$3("datalist", { id: "efpSubFormatList" }, [
                                     _createElementVNode$3("option", null, "不限"),
                                     _createElementVNode$3("option", null, "ASS"),
                                     _createElementVNode$3("option", null, "PGS"),
@@ -2789,14 +2787,14 @@ return (_ctx, _cache) => {
                                   ], -1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_130, [
-                                  _cache[117] || (_cache[117] = _createElementVNode$3("label", null, "声道（可自定义）", -1)),
+                                  _cache[116] || (_cache[116] = _createElementVNode$3("label", null, "声道（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpChList",
                                     "onUpdate:modelValue": _cache[37] || (_cache[37] = $event => ((ruleDraft.value.channels) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.channels]
                                   ]),
-                                  _cache[118] || (_cache[118] = _createElementVNode$3("datalist", { id: "efpChList" }, [
+                                  _cache[117] || (_cache[117] = _createElementVNode$3("datalist", { id: "efpChList" }, [
                                     _createElementVNode$3("option", null, "不限"),
                                     _createElementVNode$3("option", null, "2.0"),
                                     _createElementVNode$3("option", null, "5.0"),
@@ -2806,14 +2804,14 @@ return (_ctx, _cache) => {
                                   ], -1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_131, [
-                                  _cache[119] || (_cache[119] = _createElementVNode$3("label", null, "编码（可自定义）", -1)),
+                                  _cache[118] || (_cache[118] = _createElementVNode$3("label", null, "编码（可自定义）", -1)),
                                   _withDirectives$1(_createElementVNode$3("input", {
                                     list: "efpCodecList",
                                     "onUpdate:modelValue": _cache[38] || (_cache[38] = $event => ((ruleDraft.value.codec) = $event))
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.codec]
                                   ]),
-                                  _cache[120] || (_cache[120] = _createElementVNode$3("datalist", { id: "efpCodecList" }, [
+                                  _cache[119] || (_cache[119] = _createElementVNode$3("datalist", { id: "efpCodecList" }, [
                                     _createElementVNode$3("option", null, "不限"),
                                     _createElementVNode$3("option", null, "H264"),
                                     _createElementVNode$3("option", null, "HEVC"),
@@ -2834,7 +2832,7 @@ return (_ctx, _cache) => {
                 class: "btn btn-ghost",
                 onClick: _cache[39] || (_cache[39] = $event => (showLibRules.value = false))
               }, "取消"),
-              _cache[121] || (_cache[121] = _createElementVNode$3("div", { class: "spacer" }, null, -1)),
+              _cache[120] || (_cache[120] = _createElementVNode$3("div", { class: "spacer" }, null, -1)),
               _createElementVNode$3("button", {
                 class: "btn btn-primary",
                 disabled: !activeLib.value,
@@ -2853,7 +2851,7 @@ return (_ctx, _cache) => {
           _createElementVNode$3("div", _hoisted_135, [
             _createElementVNode$3("div", _hoisted_136, [
               _createElementVNode$3("div", null, [
-                _cache[122] || (_cache[122] = _createElementVNode$3("div", { class: "modal-title" }, "编辑洗版目标", -1)),
+                _cache[121] || (_cache[121] = _createElementVNode$3("div", { class: "modal-title" }, "编辑洗版目标", -1)),
                 _createElementVNode$3("div", _hoisted_137, _toDisplayString$3(selected.value?.title) + " · 保存后立即重新判定本库", 1)
               ]),
               _createElementVNode$3("button", {
@@ -2863,7 +2861,7 @@ return (_ctx, _cache) => {
             ]),
             _createElementVNode$3("div", _hoisted_138, [
               _createElementVNode$3("div", _hoisted_139, [
-                _cache[132] || (_cache[132] = _createElementVNode$3("div", { class: "mp-section-title" }, [
+                _cache[131] || (_cache[131] = _createElementVNode$3("div", { class: "mp-section-title" }, [
                   _createTextVNode$2("洗版判定"),
                   _createElementVNode$3("span", null, "决定这条要不要洗")
                 ], -1)),
@@ -2873,7 +2871,7 @@ return (_ctx, _cache) => {
                       _createVNode(_sfc_main$8, { name: "res" }),
                       _withDirectives$1(_createElementVNode$3("select", {
                         "onUpdate:modelValue": _cache[42] || (_cache[42] = $event => ((targetForm.value.maxRes) = $event))
-                      }, [...(_cache[123] || (_cache[123] = [
+                      }, [...(_cache[122] || (_cache[122] = [
                         _createElementVNode$3("option", { value: "auto" }, "自动（不限）", -1),
                         _createElementVNode$3("option", { value: "2160p" }, "2160p", -1),
                         _createElementVNode$3("option", { value: "1080p" }, "1080p", -1),
@@ -2882,14 +2880,14 @@ return (_ctx, _cache) => {
                         [_vModelSelect, targetForm.value.maxRes]
                       ])
                     ]),
-                    _cache[124] || (_cache[124] = _createElementVNode$3("div", { class: "mp-hint" }, "目标分辨率", -1))
+                    _cache[123] || (_cache[123] = _createElementVNode$3("div", { class: "mp-hint" }, "目标分辨率", -1))
                   ]),
                   _createElementVNode$3("div", _hoisted_143, [
                     _createElementVNode$3("div", _hoisted_144, [
                       _createVNode(_sfc_main$8, { name: "hdr" }),
                       _withDirectives$1(_createElementVNode$3("select", {
                         "onUpdate:modelValue": _cache[43] || (_cache[43] = $event => ((targetForm.value.hdr) = $event))
-                      }, [...(_cache[125] || (_cache[125] = [
+                      }, [...(_cache[124] || (_cache[124] = [
                         _createElementVNode$3("option", { value: "any" }, "不限", -1),
                         _createElementVNode$3("option", { value: "sdr" }, "SDR", -1),
                         _createElementVNode$3("option", { value: "hdr10" }, "HDR10", -1),
@@ -2898,14 +2896,14 @@ return (_ctx, _cache) => {
                         [_vModelSelect, targetForm.value.hdr]
                       ])
                     ]),
-                    _cache[126] || (_cache[126] = _createElementVNode$3("div", { class: "mp-hint" }, "目标动态范围", -1))
+                    _cache[125] || (_cache[125] = _createElementVNode$3("div", { class: "mp-hint" }, "目标动态范围", -1))
                   ]),
                   _createElementVNode$3("div", _hoisted_145, [
                     _createElementVNode$3("div", _hoisted_146, [
                       _createVNode(_sfc_main$8, { name: "audio" }),
                       _withDirectives$1(_createElementVNode$3("select", {
                         "onUpdate:modelValue": _cache[44] || (_cache[44] = $event => ((targetForm.value.audio) = $event))
-                      }, [...(_cache[127] || (_cache[127] = [
+                      }, [...(_cache[126] || (_cache[126] = [
                         _createElementVNode$3("option", { value: "any" }, "不限", -1),
                         _createElementVNode$3("option", { value: "51" }, "5.1", -1),
                         _createElementVNode$3("option", { value: "71" }, "7.1", -1),
@@ -2914,7 +2912,7 @@ return (_ctx, _cache) => {
                         [_vModelSelect, targetForm.value.audio]
                       ])
                     ]),
-                    _cache[128] || (_cache[128] = _createElementVNode$3("div", { class: "mp-hint" }, "音轨要求", -1))
+                    _cache[127] || (_cache[127] = _createElementVNode$3("div", { class: "mp-hint" }, "音轨要求", -1))
                   ])
                 ]),
                 _createElementVNode$3("div", _hoisted_147, [
@@ -2934,21 +2932,21 @@ return (_ctx, _cache) => {
                         ]
                       ])
                     ]),
-                    _cache[129] || (_cache[129] = _createElementVNode$3("div", { class: "mp-hint" }, "最低码率（Mbps，0=不限）", -1))
+                    _cache[128] || (_cache[128] = _createElementVNode$3("div", { class: "mp-hint" }, "最低码率（Mbps，0=不限）", -1))
                   ]),
                   _createElementVNode$3("div", _hoisted_150, [
                     _createElementVNode$3("div", _hoisted_151, [
                       _createVNode(_sfc_main$8, { name: "sub" }),
                       _withDirectives$1(_createElementVNode$3("select", {
                         "onUpdate:modelValue": _cache[46] || (_cache[46] = $event => ((targetForm.value.zhSub) = $event))
-                      }, [...(_cache[130] || (_cache[130] = [
+                      }, [...(_cache[129] || (_cache[129] = [
                         _createElementVNode$3("option", { value: false }, "不限", -1),
                         _createElementVNode$3("option", { value: true }, "必须中字", -1)
                       ]))], 512), [
                         [_vModelSelect, targetForm.value.zhSub]
                       ])
                     ]),
-                    _cache[131] || (_cache[131] = _createElementVNode$3("div", { class: "mp-hint" }, "中文字幕要求", -1))
+                    _cache[130] || (_cache[130] = _createElementVNode$3("div", { class: "mp-hint" }, "中文字幕要求", -1))
                   ])
                 ])
               ])
@@ -2958,7 +2956,7 @@ return (_ctx, _cache) => {
                 class: "btn btn-ghost",
                 onClick: _cache[47] || (_cache[47] = $event => (showTarget.value = false))
               }, "取消"),
-              _cache[133] || (_cache[133] = _createElementVNode$3("div", { class: "spacer" }, null, -1)),
+              _cache[132] || (_cache[132] = _createElementVNode$3("div", { class: "spacer" }, null, -1)),
               _createElementVNode$3("button", {
                 class: "btn btn-primary",
                 onClick: saveTarget
@@ -2971,12 +2969,12 @@ return (_ctx, _cache) => {
       ? (_openBlock$3(), _createElementBlock$3("div", {
           key: 3,
           class: "modal-mask",
-          onClick: _cache[73] || (_cache[73] = _withModifiers($event => (showSub.value = false), ["self"]))
+          onClick: _cache[72] || (_cache[72] = _withModifiers($event => (showSub.value = false), ["self"]))
         }, [
           _createElementVNode$3("div", _hoisted_153, [
             _createElementVNode$3("div", _hoisted_154, [
               _createElementVNode$3("div", null, [
-                _cache[134] || (_cache[134] = _createElementVNode$3("div", { class: "modal-title" }, "编辑订阅", -1)),
+                _cache[133] || (_cache[133] = _createElementVNode$3("div", { class: "modal-title" }, "编辑订阅", -1)),
                 _createElementVNode$3("div", _hoisted_155, _toDisplayString$3(selected.value?.title) + " · 参数与 MP 订阅一致", 1)
               ]),
               _createElementVNode$3("button", {
@@ -2999,7 +2997,7 @@ return (_ctx, _cache) => {
                   _createElementVNode$3("div", _hoisted_158, _toDisplayString$3(selected.value?.type === 'Series' ? 'MP 按季订阅；请选择只补当前季，还是整剧订阅。' : '将为该电影创建一条 MP 洗版订阅。'), 1),
                   (selected.value?.type === 'Series')
                     ? (_openBlock$3(), _createElementBlock$3("div", _hoisted_159, [
-                        _cache[135] || (_cache[135] = _createElementVNode$3("div", { class: "mp-section-title" }, [
+                        _cache[134] || (_cache[134] = _createElementVNode$3("div", { class: "mp-section-title" }, [
                           _createTextVNode$2("订阅范围"),
                           _createElementVNode$3("span", null, "确认按季还是整剧")
                         ], -1)),
@@ -3028,7 +3026,7 @@ return (_ctx, _cache) => {
                             [_vModelText$1, subKeyword.value]
                           ])
                         ]),
-                        _cache[136] || (_cache[136] = _createElementVNode$3("div", { class: "mp-hint" }, "搜索关键词", -1))
+                        _cache[135] || (_cache[135] = _createElementVNode$3("div", { class: "mp-hint" }, "搜索关键词", -1))
                       ]),
                       _createElementVNode$3("div", _hoisted_165, [
                         _createElementVNode$3("div", _hoisted_166, [
@@ -3046,7 +3044,7 @@ return (_ctx, _cache) => {
                             ]
                           ])
                         ]),
-                        _cache[137] || (_cache[137] = _createElementVNode$3("div", { class: "mp-hint" }, "剧集总集数", -1))
+                        _cache[136] || (_cache[136] = _createElementVNode$3("div", { class: "mp-hint" }, "剧集总集数", -1))
                       ]),
                       _createElementVNode$3("div", _hoisted_167, [
                         _createElementVNode$3("div", _hoisted_168, [
@@ -3064,7 +3062,7 @@ return (_ctx, _cache) => {
                             ]
                           ])
                         ]),
-                        _cache[138] || (_cache[138] = _createElementVNode$3("div", { class: "mp-hint" }, "开始订阅集数", -1))
+                        _cache[137] || (_cache[137] = _createElementVNode$3("div", { class: "mp-hint" }, "开始订阅集数", -1))
                       ])
                     ]),
                     _createElementVNode$3("div", _hoisted_169, [
@@ -3073,20 +3071,20 @@ return (_ctx, _cache) => {
                           _createVNode(_sfc_main$8, { name: "star" }),
                           _withDirectives$1(_createElementVNode$3("select", {
                             "onUpdate:modelValue": _cache[57] || (_cache[57] = $event => ((subForm.value.quality) = $event))
-                          }, [...(_cache[139] || (_cache[139] = [
-                            _createStaticVNode("<option value=\"\" data-v-c9a56671>全部</option><option value=\"BluRay\" data-v-c9a56671>蓝光</option><option value=\"Remux\" data-v-c9a56671>Remux</option><option value=\"WEB-DL\" data-v-c9a56671>WEB-DL</option><option value=\"HDTV\" data-v-c9a56671>HDTV</option>", 5)
+                          }, [...(_cache[138] || (_cache[138] = [
+                            _createStaticVNode("<option value=\"\" data-v-044de270>全部</option><option value=\"BluRay\" data-v-044de270>蓝光</option><option value=\"Remux\" data-v-044de270>Remux</option><option value=\"WEB-DL\" data-v-044de270>WEB-DL</option><option value=\"HDTV\" data-v-044de270>HDTV</option>", 5)
                           ]))], 512), [
                             [_vModelSelect, subForm.value.quality]
                           ])
                         ]),
-                        _cache[140] || (_cache[140] = _createElementVNode$3("div", { class: "mp-hint" }, "订阅资源质量", -1))
+                        _cache[139] || (_cache[139] = _createElementVNode$3("div", { class: "mp-hint" }, "订阅资源质量", -1))
                       ]),
                       _createElementVNode$3("div", _hoisted_172, [
                         _createElementVNode$3("div", _hoisted_173, [
                           _createVNode(_sfc_main$8, { name: "res" }),
                           _withDirectives$1(_createElementVNode$3("select", {
                             "onUpdate:modelValue": _cache[58] || (_cache[58] = $event => ((subForm.value.resolution) = $event))
-                          }, [...(_cache[141] || (_cache[141] = [
+                          }, [...(_cache[140] || (_cache[140] = [
                             _createElementVNode$3("option", { value: "" }, "全部", -1),
                             _createElementVNode$3("option", { value: "2160p" }, "4K", -1),
                             _createElementVNode$3("option", { value: "1080p" }, "1080p", -1),
@@ -3095,42 +3093,29 @@ return (_ctx, _cache) => {
                             [_vModelSelect, subForm.value.resolution]
                           ])
                         ]),
-                        _cache[142] || (_cache[142] = _createElementVNode$3("div", { class: "mp-hint" }, "订阅资源分辨率", -1))
+                        _cache[141] || (_cache[141] = _createElementVNode$3("div", { class: "mp-hint" }, "订阅资源分辨率", -1))
                       ]),
                       _createElementVNode$3("div", _hoisted_174, [
                         _createElementVNode$3("div", _hoisted_175, [
                           _createVNode(_sfc_main$8, { name: "hdr" }),
                           _withDirectives$1(_createElementVNode$3("select", {
                             "onUpdate:modelValue": _cache[59] || (_cache[59] = $event => ((subForm.value.effect) = $event))
-                          }, [...(_cache[143] || (_cache[143] = [
-                            _createStaticVNode("<option value=\"\" data-v-c9a56671>全部</option><option value=\"DolbyVision\" data-v-c9a56671>杜比视界</option><option value=\"Atmos\" data-v-c9a56671>杜比全景声</option><option value=\"HDR\" data-v-c9a56671>HDR</option><option value=\"SDR\" data-v-c9a56671>SDR</option>", 5)
+                          }, [...(_cache[142] || (_cache[142] = [
+                            _createStaticVNode("<option value=\"\" data-v-044de270>全部</option><option value=\"DolbyVision\" data-v-044de270>杜比视界</option><option value=\"Atmos\" data-v-044de270>杜比全景声</option><option value=\"HDR\" data-v-044de270>HDR</option><option value=\"SDR\" data-v-044de270>SDR</option>", 5)
                           ]))], 512), [
                             [_vModelSelect, subForm.value.effect]
                           ])
                         ]),
-                        _cache[144] || (_cache[144] = _createElementVNode$3("div", { class: "mp-hint" }, "订阅资源特效", -1))
+                        _cache[143] || (_cache[143] = _createElementVNode$3("div", { class: "mp-hint" }, "订阅资源特效", -1))
                       ])
                     ]),
                     _createElementVNode$3("div", _hoisted_176, [
                       _createElementVNode$3("div", _hoisted_177, [
                         _createElementVNode$3("div", _hoisted_178, [
-                          _createVNode(_sfc_main$8, { name: "lang" }),
-                          _withDirectives$1(_createElementVNode$3("select", {
-                            "onUpdate:modelValue": _cache[60] || (_cache[60] = $event => ((subForm.value.site) = $event))
-                          }, [...(_cache[145] || (_cache[145] = [
-                            _createStaticVNode("<option value=\"\" data-v-c9a56671>跟随系统</option><option value=\"1\" data-v-c9a56671>观众</option><option value=\"2\" data-v-c9a56671>馒头</option><option value=\"3\" data-v-c9a56671>红叶</option><option value=\"4\" data-v-c9a56671>听听</option>", 5)
-                          ]))], 512), [
-                            [_vModelSelect, subForm.value.site]
-                          ])
-                        ]),
-                        _cache[146] || (_cache[146] = _createElementVNode$3("div", { class: "mp-hint" }, "订阅站点范围", -1))
-                      ]),
-                      _createElementVNode$3("div", _hoisted_179, [
-                        _createElementVNode$3("div", _hoisted_180, [
                           _createVNode(_sfc_main$8, { name: "download" }),
                           _withDirectives$1(_createElementVNode$3("select", {
-                            "onUpdate:modelValue": _cache[61] || (_cache[61] = $event => ((subForm.value.downloader) = $event))
-                          }, [...(_cache[147] || (_cache[147] = [
+                            "onUpdate:modelValue": _cache[60] || (_cache[60] = $event => ((subForm.value.downloader) = $event))
+                          }, [...(_cache[144] || (_cache[144] = [
                             _createElementVNode$3("option", { value: "" }, "默认", -1),
                             _createElementVNode$3("option", { value: "1" }, "下载器1", -1),
                             _createElementVNode$3("option", { value: "2" }, "下载器2", -1)
@@ -3138,159 +3123,159 @@ return (_ctx, _cache) => {
                             [_vModelSelect, subForm.value.downloader]
                           ])
                         ]),
-                        _cache[148] || (_cache[148] = _createElementVNode$3("div", { class: "mp-hint" }, "下载器", -1))
+                        _cache[145] || (_cache[145] = _createElementVNode$3("div", { class: "mp-hint" }, "下载器", -1))
                       ])
                     ]),
-                    _createElementVNode$3("div", _hoisted_181, [
-                      _createElementVNode$3("div", _hoisted_182, [
+                    _createElementVNode$3("div", _hoisted_179, [
+                      _createElementVNode$3("div", _hoisted_180, [
                         _createVNode(_sfc_main$8, { name: "folder" }),
                         _withDirectives$1(_createElementVNode$3("input", {
-                          "onUpdate:modelValue": _cache[62] || (_cache[62] = $event => ((subForm.value.save_path) = $event)),
+                          "onUpdate:modelValue": _cache[61] || (_cache[61] = $event => ((subForm.value.save_path) = $event)),
                           type: "text",
-                          placeholder: "/video/pt做种入库/"
+                          placeholder: "/media/movies/"
                         }, null, 512), [
                           [_vModelText$1, subForm.value.save_path]
                         ])
                       ]),
-                      _cache[149] || (_cache[149] = _createElementVNode$3("div", { class: "mp-hint" }, "指定保存路径，留空自动使用下载目录", -1))
+                      _cache[146] || (_cache[146] = _createElementVNode$3("div", { class: "mp-hint" }, "指定保存路径，留空自动使用下载目录", -1))
                     ]),
-                    _createElementVNode$3("div", _hoisted_183, [
-                      _cache[150] || (_cache[150] = _createElementVNode$3("div", null, [
+                    _createElementVNode$3("div", _hoisted_181, [
+                      _cache[147] || (_cache[147] = _createElementVNode$3("div", null, [
                         _createElementVNode$3("b", null, "全量洗版"),
                         _createElementVNode$3("span", null, "只下载覆盖全集的整包资源，不按单集拆包")
                       ], -1)),
                       _createElementVNode$3("button", {
                         class: _normalizeClass$3(["switch", { on: subForm.value.best_version_full }]),
-                        onClick: _cache[63] || (_cache[63] = $event => (subForm.value.best_version_full = !subForm.value.best_version_full))
+                        onClick: _cache[62] || (_cache[62] = $event => (subForm.value.best_version_full = !subForm.value.best_version_full))
                       }, null, 2)
                     ]),
-                    _createElementVNode$3("div", _hoisted_184, [
-                      _cache[151] || (_cache[151] = _createElementVNode$3("div", null, [
+                    _createElementVNode$3("div", _hoisted_182, [
+                      _cache[148] || (_cache[148] = _createElementVNode$3("div", null, [
                         _createElementVNode$3("b", null, "使用 IMDb 搜索"),
                         _createElementVNode$3("span", null, "开启后使用 IMDbID 精确搜索资源")
                       ], -1)),
                       _createElementVNode$3("button", {
                         class: _normalizeClass$3(["switch", { on: subForm.value.search_imdbid }]),
-                        onClick: _cache[64] || (_cache[64] = $event => (subForm.value.search_imdbid = !subForm.value.search_imdbid))
+                        onClick: _cache[63] || (_cache[63] = $event => (subForm.value.search_imdbid = !subForm.value.search_imdbid))
                       }, null, 2)
                     ])
                   ])
                 ]))
-              : (_openBlock$3(), _createElementBlock$3("div", _hoisted_185, [
-                  _createElementVNode$3("div", _hoisted_186, [
-                    _createElementVNode$3("div", _hoisted_187, [
-                      _createElementVNode$3("div", _hoisted_188, [
+              : (_openBlock$3(), _createElementBlock$3("div", _hoisted_183, [
+                  _createElementVNode$3("div", _hoisted_184, [
+                    _createElementVNode$3("div", _hoisted_185, [
+                      _createElementVNode$3("div", _hoisted_186, [
                         _withDirectives$1(_createElementVNode$3("textarea", {
-                          "onUpdate:modelValue": _cache[65] || (_cache[65] = $event => ((subForm.value.include) = $event)),
+                          "onUpdate:modelValue": _cache[64] || (_cache[64] = $event => ((subForm.value.include) = $event)),
                           placeholder: "包含：关键字、正则"
                         }, null, 512), [
                           [_vModelText$1, subForm.value.include]
                         ])
                       ]),
-                      _cache[152] || (_cache[152] = _createElementVNode$3("div", { class: "mp-hint" }, "包含规则，支持正则表达式", -1))
+                      _cache[149] || (_cache[149] = _createElementVNode$3("div", { class: "mp-hint" }, "包含规则，支持正则表达式", -1))
                     ]),
-                    _createElementVNode$3("div", _hoisted_189, [
-                      _createElementVNode$3("div", _hoisted_190, [
+                    _createElementVNode$3("div", _hoisted_187, [
+                      _createElementVNode$3("div", _hoisted_188, [
                         _withDirectives$1(_createElementVNode$3("textarea", {
-                          "onUpdate:modelValue": _cache[66] || (_cache[66] = $event => ((subForm.value.exclude) = $event)),
+                          "onUpdate:modelValue": _cache[65] || (_cache[65] = $event => ((subForm.value.exclude) = $event)),
                           placeholder: "排除：关键字、正则"
                         }, null, 512), [
                           [_vModelText$1, subForm.value.exclude]
                         ])
                       ]),
-                      _cache[153] || (_cache[153] = _createElementVNode$3("div", { class: "mp-hint" }, "排除规则，支持正则表达式", -1))
+                      _cache[150] || (_cache[150] = _createElementVNode$3("div", { class: "mp-hint" }, "排除规则，支持正则表达式", -1))
                     ])
                   ]),
-                  _createElementVNode$3("div", _hoisted_191, [
-                    _createElementVNode$3("div", _hoisted_192, [
+                  _createElementVNode$3("div", _hoisted_189, [
+                    _createElementVNode$3("div", _hoisted_190, [
                       _createVNode(_sfc_main$8, { name: "target" }),
                       _withDirectives$1(_createElementVNode$3("select", {
-                        "onUpdate:modelValue": _cache[67] || (_cache[67] = $event => ((subForm.value.filter_groups) = $event))
+                        "onUpdate:modelValue": _cache[66] || (_cache[66] = $event => ((subForm.value.filter_groups) = $event))
                       }, [
-                        _cache[154] || (_cache[154] = _createElementVNode$3("option", { value: "" }, "全部规则组", -1)),
+                        _cache[151] || (_cache[151] = _createElementVNode$3("option", { value: "" }, "全部规则组", -1)),
                         (_openBlock$3(true), _createElementBlock$3(_Fragment$3, null, _renderList$3(ruleOptions.value, (o) => {
                           return (_openBlock$3(), _createElementBlock$3("option", {
                             key: o.value,
                             value: o.value
-                          }, _toDisplayString$3(o.title), 9, _hoisted_193))
+                          }, _toDisplayString$3(o.title), 9, _hoisted_191))
                         }), 128))
                       ], 512), [
                         [_vModelSelect, subForm.value.filter_groups]
                       ])
                     ]),
-                    _cache[155] || (_cache[155] = _createElementVNode$3("div", { class: "mp-hint" }, "按选定的过滤规则组对订阅进行过滤", -1))
+                    _cache[152] || (_cache[152] = _createElementVNode$3("div", { class: "mp-hint" }, "按选定的过滤规则组对订阅进行过滤", -1))
                   ]),
-                  _createElementVNode$3("div", _hoisted_194, [
-                    _createElementVNode$3("div", _hoisted_195, [
-                      _createElementVNode$3("div", _hoisted_196, [
+                  _createElementVNode$3("div", _hoisted_192, [
+                    _createElementVNode$3("div", _hoisted_193, [
+                      _createElementVNode$3("div", _hoisted_194, [
                         _createVNode(_sfc_main$8, { name: "tv" }),
                         _withDirectives$1(_createElementVNode$3("select", {
-                          "onUpdate:modelValue": _cache[68] || (_cache[68] = $event => ((subForm.value.episode_group) = $event))
-                        }, [...(_cache[156] || (_cache[156] = [
+                          "onUpdate:modelValue": _cache[67] || (_cache[67] = $event => ((subForm.value.episode_group) = $event))
+                        }, [...(_cache[153] || (_cache[153] = [
                           _createElementVNode$3("option", { value: "" }, "默认", -1),
                           _createElementVNode$3("option", { value: "tmdb" }, "TMDB 播出顺序", -1)
                         ]))], 512), [
                           [_vModelSelect, subForm.value.episode_group]
                         ])
                       ]),
-                      _cache[157] || (_cache[157] = _createElementVNode$3("div", { class: "mp-hint" }, "按特定剧集组识别和刮削", -1))
+                      _cache[154] || (_cache[154] = _createElementVNode$3("div", { class: "mp-hint" }, "按特定剧集组识别和刮削", -1))
                     ]),
-                    _createElementVNode$3("div", _hoisted_197, [
-                      _createElementVNode$3("div", _hoisted_198, [
+                    _createElementVNode$3("div", _hoisted_195, [
+                      _createElementVNode$3("div", _hoisted_196, [
                         _createVNode(_sfc_main$8, { name: "calendar" }),
                         _withDirectives$1(_createElementVNode$3("select", {
-                          "onUpdate:modelValue": _cache[69] || (_cache[69] = $event => ((subForm.value.season) = $event))
+                          "onUpdate:modelValue": _cache[68] || (_cache[68] = $event => ((subForm.value.season) = $event))
                         }, [
-                          _cache[158] || (_cache[158] = _createElementVNode$3("option", { value: "" }, "全部季", -1)),
+                          _cache[155] || (_cache[155] = _createElementVNode$3("option", { value: "" }, "全部季", -1)),
                           (_openBlock$3(), _createElementBlock$3(_Fragment$3, null, _renderList$3(10, (n) => {
                             return _createElementVNode$3("option", {
                               key: n,
                               value: String(n)
-                            }, "第 " + _toDisplayString$3(n) + " 季", 9, _hoisted_199)
+                            }, "第 " + _toDisplayString$3(n) + " 季", 9, _hoisted_197)
                           }), 64))
                         ], 512), [
                           [_vModelSelect, subForm.value.season]
                         ])
                       ]),
-                      _cache[159] || (_cache[159] = _createElementVNode$3("div", { class: "mp-hint" }, "指定任意季订阅", -1))
+                      _cache[156] || (_cache[156] = _createElementVNode$3("div", { class: "mp-hint" }, "指定任意季订阅", -1))
                     ]),
-                    _createElementVNode$3("div", _hoisted_200, [
-                      _createElementVNode$3("div", _hoisted_201, [
+                    _createElementVNode$3("div", _hoisted_198, [
+                      _createElementVNode$3("div", _hoisted_199, [
                         _createVNode(_sfc_main$8, { name: "tag" }),
                         _withDirectives$1(_createElementVNode$3("input", {
-                          "onUpdate:modelValue": _cache[70] || (_cache[70] = $event => ((subForm.value.media_category) = $event)),
+                          "onUpdate:modelValue": _cache[69] || (_cache[69] = $event => ((subForm.value.media_category) = $event)),
                           type: "text",
                           placeholder: "自定义类别"
                         }, null, 512), [
                           [_vModelText$1, subForm.value.media_category]
                         ])
                       ]),
-                      _cache[160] || (_cache[160] = _createElementVNode$3("div", { class: "mp-hint" }, "指定类别名称，留空自动识别", -1))
+                      _cache[157] || (_cache[157] = _createElementVNode$3("div", { class: "mp-hint" }, "指定类别名称，留空自动识别", -1))
                     ])
                   ]),
-                  _createElementVNode$3("div", _hoisted_202, [
-                    _createElementVNode$3("div", _hoisted_203, [
+                  _createElementVNode$3("div", _hoisted_200, [
+                    _createElementVNode$3("div", _hoisted_201, [
                       _withDirectives$1(_createElementVNode$3("textarea", {
-                        "onUpdate:modelValue": _cache[71] || (_cache[71] = $event => ((subForm.value.custom_words) = $event)),
+                        "onUpdate:modelValue": _cache[70] || (_cache[70] = $event => ((subForm.value.custom_words) = $event)),
                         placeholder: "每行一条：包含/排除、替换或集偏移"
                       }, null, 512), [
                         [_vModelText$1, subForm.value.custom_words]
                       ])
                     ]),
-                    _cache[161] || (_cache[161] = _createElementVNode$3("div", { class: "mp-hint" }, "自定义识别词", -1))
+                    _cache[158] || (_cache[158] = _createElementVNode$3("div", { class: "mp-hint" }, "自定义识别词", -1))
                   ])
                 ])),
-            _createElementVNode$3("div", _hoisted_204, [
+            _createElementVNode$3("div", _hoisted_202, [
               _createElementVNode$3("button", {
                 class: "btn btn-ghost",
-                onClick: _cache[72] || (_cache[72] = $event => (showSub.value = false))
+                onClick: _cache[71] || (_cache[71] = $event => (showSub.value = false))
               }, "取消"),
-              _cache[162] || (_cache[162] = _createElementVNode$3("div", { class: "spacer" }, null, -1)),
+              _cache[159] || (_cache[159] = _createElementVNode$3("div", { class: "spacer" }, null, -1)),
               _createElementVNode$3("button", {
                 class: "btn btn-primary",
                 disabled: submitting.value,
                 onClick: confirmSubscribe
-              }, _toDisplayString$3(submitting.value ? '提交中…' : '保存并订阅'), 9, _hoisted_205)
+              }, _toDisplayString$3(submitting.value ? '提交中…' : '保存并订阅'), 9, _hoisted_203)
             ])
           ])
         ]))
@@ -3300,7 +3285,7 @@ return (_ctx, _cache) => {
 }
 
 };
-const Library = /*#__PURE__*/_export_sfc(_sfc_main$3, [['__scopeId',"data-v-c9a56671"]]);
+const Library = /*#__PURE__*/_export_sfc(_sfc_main$3, [['__scopeId',"data-v-044de270"]]);
 
 const {createElementVNode:_createElementVNode$2,normalizeClass:_normalizeClass$2,toDisplayString:_toDisplayString$2,createTextVNode:_createTextVNode$1,openBlock:_openBlock$2,createElementBlock:_createElementBlock$2,createCommentVNode:_createCommentVNode$2,renderList:_renderList$2,Fragment:_Fragment$2} = await importShared('vue');
 
