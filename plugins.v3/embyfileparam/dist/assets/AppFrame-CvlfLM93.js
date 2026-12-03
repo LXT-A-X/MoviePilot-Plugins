@@ -4025,6 +4025,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const AppFrame = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-221f4836"]]);
+const AppFrame = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-fcac859c"]]);
 
 export { AppFrame as A };
