@@ -2774,7 +2774,7 @@ return (_ctx, _cache) => {
                                   }, null, 512), [
                                     [_vModelText$1, ruleDraft.value.audioCodec]
                                   ]),
-                                  _cache[111] || (_cache[111] = _createStaticVNode("<datalist id=\"efpAudioCodecList\" data-v-73bb0020><option data-v-73bb0020>不限</option><option data-v-73bb0020>AAC</option><option data-v-73bb0020>AC3</option><option data-v-73bb0020>EAC3</option><option data-v-73bb0020>DTS</option><option data-v-73bb0020>DTS-HD</option><option data-v-73bb0020>DTS:X</option><option data-v-73bb0020>TrueHD</option><option data-v-73bb0020>Atmos</option><option data-v-73bb0020>FLAC</option><option data-v-73bb0020>LPCM</option><option data-v-73bb0020>Opus</option></datalist>", 1))
+                                  _cache[111] || (_cache[111] = _createStaticVNode("<datalist id=\"efpAudioCodecList\" data-v-481d63f7><option data-v-481d63f7>不限</option><option data-v-481d63f7>AAC</option><option data-v-481d63f7>AC3</option><option data-v-481d63f7>EAC3</option><option data-v-481d63f7>DTS</option><option data-v-481d63f7>DTS-HD</option><option data-v-481d63f7>DTS:X</option><option data-v-481d63f7>TrueHD</option><option data-v-481d63f7>Atmos</option><option data-v-481d63f7>FLAC</option><option data-v-481d63f7>LPCM</option><option data-v-481d63f7>Opus</option></datalist>", 1))
                                 ]),
                                 _createElementVNode$3("div", _hoisted_126, [
                                   _cache[112] || (_cache[112] = _createElementVNode$3("label", null, "最低码率 Mbps（可自定义）", -1)),
@@ -3106,7 +3106,7 @@ return (_ctx, _cache) => {
                           _withDirectives$1(_createElementVNode$3("select", {
                             "onUpdate:modelValue": _cache[57] || (_cache[57] = $event => ((subForm.value.quality) = $event))
                           }, [...(_cache[140] || (_cache[140] = [
-                            _createStaticVNode("<option value=\"\" data-v-73bb0020>全部</option><option value=\"BluRay\" data-v-73bb0020>蓝光</option><option value=\"Remux\" data-v-73bb0020>Remux</option><option value=\"WEB-DL\" data-v-73bb0020>WEB-DL</option><option value=\"HDTV\" data-v-73bb0020>HDTV</option>", 5)
+                            _createStaticVNode("<option value=\"\" data-v-481d63f7>全部</option><option value=\"BluRay\" data-v-481d63f7>蓝光</option><option value=\"Remux\" data-v-481d63f7>Remux</option><option value=\"WEB-DL\" data-v-481d63f7>WEB-DL</option><option value=\"HDTV\" data-v-481d63f7>HDTV</option>", 5)
                           ]))], 512), [
                             [_vModelSelect, subForm.value.quality]
                           ])
@@ -3135,7 +3135,7 @@ return (_ctx, _cache) => {
                           _withDirectives$1(_createElementVNode$3("select", {
                             "onUpdate:modelValue": _cache[59] || (_cache[59] = $event => ((subForm.value.effect) = $event))
                           }, [...(_cache[144] || (_cache[144] = [
-                            _createStaticVNode("<option value=\"\" data-v-73bb0020>全部</option><option value=\"DolbyVision\" data-v-73bb0020>杜比视界</option><option value=\"Atmos\" data-v-73bb0020>杜比全景声</option><option value=\"HDR\" data-v-73bb0020>HDR</option><option value=\"SDR\" data-v-73bb0020>SDR</option>", 5)
+                            _createStaticVNode("<option value=\"\" data-v-481d63f7>全部</option><option value=\"DolbyVision\" data-v-481d63f7>杜比视界</option><option value=\"Atmos\" data-v-481d63f7>杜比全景声</option><option value=\"HDR\" data-v-481d63f7>HDR</option><option value=\"SDR\" data-v-481d63f7>SDR</option>", 5)
                           ]))], 512), [
                             [_vModelSelect, subForm.value.effect]
                           ])
@@ -3319,7 +3319,7 @@ return (_ctx, _cache) => {
 }
 
 };
-const Library = /*#__PURE__*/_export_sfc(_sfc_main$3, [['__scopeId',"data-v-73bb0020"]]);
+const Library = /*#__PURE__*/_export_sfc(_sfc_main$3, [['__scopeId',"data-v-481d63f7"]]);
 
 const {createElementVNode:_createElementVNode$2,normalizeClass:_normalizeClass$2,toDisplayString:_toDisplayString$2,createTextVNode:_createTextVNode$1,openBlock:_openBlock$2,createElementBlock:_createElementBlock$2,createCommentVNode:_createCommentVNode$2,renderList:_renderList$2,Fragment:_Fragment$2} = await importShared('vue');
 
@@ -3564,7 +3564,7 @@ return (_ctx, _cache) => {
 }
 
 };
-const Waiting = /*#__PURE__*/_export_sfc(_sfc_main$2, [['__scopeId',"data-v-e173f169"]]);
+const Waiting = /*#__PURE__*/_export_sfc(_sfc_main$2, [['__scopeId',"data-v-92f75f70"]]);
 
 const {createElementVNode:_createElementVNode$1,normalizeClass:_normalizeClass$1,vModelText:_vModelText,withDirectives:_withDirectives,openBlock:_openBlock$1,createElementBlock:_createElementBlock$1,createCommentVNode:_createCommentVNode$1,renderList:_renderList$1,Fragment:_Fragment$1,toDisplayString:_toDisplayString$1} = await importShared('vue');
 
@@ -3818,7 +3818,7 @@ return (_ctx, _cache) => {
 }
 
 };
-const Settings = /*#__PURE__*/_export_sfc(_sfc_main$1, [['__scopeId',"data-v-04a29cb6"]]);
+const Settings = /*#__PURE__*/_export_sfc(_sfc_main$1, [['__scopeId',"data-v-66207a31"]]);
 
 const {createElementVNode:_createElementVNode,openBlock:_openBlock,createElementBlock:_createElementBlock,renderList:_renderList,Fragment:_Fragment,createCommentVNode:_createCommentVNode,toDisplayString:_toDisplayString,createTextVNode:_createTextVNode,normalizeClass:_normalizeClass,resolveDynamicComponent:_resolveDynamicComponent,createBlock:_createBlock} = await importShared('vue');
 
@@ -4025,6 +4025,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const AppFrame = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-fcac859c"]]);
+const AppFrame = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-bbe36567"]]);
 
 export { AppFrame as A };

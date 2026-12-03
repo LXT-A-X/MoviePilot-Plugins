@@ -964,6 +964,7 @@ function closePlugin() {
 <style>
 /* Phone layout: preserve desktop design while providing mobile navigation. */
 .efp-design .mobile-back { display:none; }
+.efp-design .efp-library > .topbar .topbar-title { display:none; }
 @media (max-width: 720px) {
   .efp-design {
     box-sizing:border-box;
