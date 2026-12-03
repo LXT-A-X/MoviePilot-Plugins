@@ -67,7 +67,7 @@ class EmbyFileParam(_PluginBase):
     plugin_name = "Emby 文件参数提取"
     plugin_desc = "扫描 Emby 媒体库文件技术参数（编码/分辨率/HDR/音轨/字幕），季内聚合偏离点名，规则评分生成洗版队列"
     plugin_icon = "https://raw.githubusercontent.com/LXT-A-X/MoviePilot-Plugins/main/icons/embyfileparam.png"
-    plugin_version = "2.9.8"
+    plugin_version = "2.9.9"
     plugin_author = "LXT-A-X"
     author_url = "https://github.com/LXT-A-X"
     plugin_config_prefix = "embyfileparam_"
