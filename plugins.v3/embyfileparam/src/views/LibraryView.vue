@@ -1,5 +1,5 @@
 <script setup>
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import api from '../api/client.js'
 import Icon from '../components/Icon.vue'
 import StreamTracks from '../components/StreamTracks.vue'
@@ -34,6 +34,7 @@ const scanProgress = ref(0)
 const scanDone = ref(false)
 const scanAt = ref('')
 let scanTimer = null
+let scanTimeout = null
 const submitting = ref(false)
 const serverSkey = ref('')
 const search = ref('')
@@ -60,6 +61,15 @@ const autoSub = ref(false)
 const filterOpen = ref(false)
 const epFilterOpen = ref(false)
 const collapsed = ref(new Set())
+const mobileDetail = ref(false)
+
+function showMobileDetail(it) {
+  mobileDetail.value = true
+  selectItem(it)
+}
+function backToMobileList() {
+  mobileDetail.value = false
+}
 
 const libModes = [{ title: '跟随全局', value: 'global' }, { title: 'MP 规则组', value: 'mp' }, { title: '自定义参数', value: 'custom' }]
 const libRes = [{ title: '不限', value: 'any' }, { title: '2160p', value: '2160p' }, { title: '1080p', value: '1080p' }, { title: '720p', value: '720p' }]
@@ -141,7 +151,7 @@ async function startScan() {
   try {
     const r = await api.post(props.api, '/scan', { server_id: serverSkey.value, mode: 'full' })
     emit('notify', r?.message || '扫描已开始')
-    setTimeout(async () => {
+    scanTimeout = setTimeout(async () => {
       try { await load(); await runWash() } finally {
         if (scanTimer) clearInterval(scanTimer)
         scanProgress.value = 100
@@ -847,11 +857,19 @@ const status = computed(() => {
 })
 
 onMounted(async () => { await ensureServer(); await runWash(); await load() })
+onUnmounted(() => {
+  if (scanTimer) clearInterval(scanTimer)
+  if (scanTimeout) clearTimeout(scanTimeout)
+  scanTimer = null
+  scanTimeout = null
+})
 </script>
 
 <template>
   <div class="efp-library">
     <div class="topbar">
+      <div class="topbar-title">媒体库 <span>{{ total }}</span></div>
+      <button v-if="mobileDetail" type="button" class="mobile-back" @click="backToMobileList">‹ <span>媒体库</span></button>
       <div class="top-actions">
         <button class="mini-select" @click="openLibRules"><Icon name="target"/>洗版规则</button>
         <button class="scan-btn" :disabled="scanning" @click="startScan"><Icon name="scan"/>扫描</button>
@@ -864,7 +882,7 @@ onMounted(async () => { await ensureServer(); await runWash(); await load() })
 
 
     <div class="main-grid">
-      <section class="pane list-pane">
+      <section class="pane list-pane" :class="{ 'mobile-hidden': mobileDetail }">
         <div class="list-search">
           <div class="filter-search-row">
             <label class="global-search"><Icon name="search"/><input v-model="search" type="text" placeholder="搜索电影 / 剧集…"><button v-if="search" type="button" class="search-clear" @mousedown.prevent="search = ''">×</button></label>
@@ -896,7 +914,7 @@ onMounted(async () => { await ensureServer(); await runWash(); await load() })
               <Icon :name="list[0]?.type === 'Series' ? 'tv' : 'film'" class="gicon"/>
               <span>{{ lib }}</span><span class="gcount">{{ list.length }}</span>
             </div>
-            <div v-for="it in list" v-show="!collapsed.has(lib)" :key="it.item_id" class="item" :class="{ on: selected?.item_id === it.item_id }" @click="selectItem(it)">
+            <div v-for="it in list" v-show="!collapsed.has(lib)" :key="it.item_id" class="item" :class="{ on: selected?.item_id === it.item_id }" @click="showMobileDetail(it)">
               <span class="qdot" :class="isSkip(it) ? 'skip' : isBad(it) ? 'bad' : 'good'"></span>
               <div class="item-main">
                 <div class="item-title">{{ titleOf(it) }}</div>
@@ -908,7 +926,7 @@ onMounted(async () => { await ensureServer(); await runWash(); await load() })
         </div>
       </section>
 
-      <section class="pane detail-pane">
+      <section class="pane detail-pane" :class="{ 'mobile-active': mobileDetail }">
         <div v-if="!selected" class="empty-list">选择左侧条目查看详情</div>
         <template v-else>
           <header class="hero">
