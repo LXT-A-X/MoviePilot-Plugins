@@ -15,7 +15,6 @@
 - [插件详情](#插件详情)
   - [字幕字体代理 FontInAssProxy](#字幕字体代理-fontinassproxy)
   - [Emby 演职人员中文化 EmbyPeopleLocalize](#emby-演职人员中文化-embypeoplelocalize)
-  - [Emby 文件参数提取 EmbyFileParam](#emby-文件参数提取-embyfileparam)
   - [字体分类管家 Zitifenlei](#字体分类管家-zitifenlei)
   - [OpenClash 控制面板 OpenClashPanel](#openclash-控制面板-openclashpanel)
   - [MKV 工具箱 MkvToolkit](#mkv-工具箱-mkvtoolkit)
@@ -37,7 +36,6 @@ MoviePilot-Plugins/
 │   ├── embypeoplelocalize/
 │   └── zitifenlei/
 └── plugins.v3/            # 适用于 MoviePilot V3 的插件源码（含前端 dist）
-    ├── embyfileparam/
     ├── embypeoplelocalize/
     ├── fontinassproxy/
     ├── mkvtoolkit/
@@ -65,7 +63,6 @@ MoviePilot-Plugins/
 | --- | --- | --- | --- | --- |
 | **字幕字体代理** FontInAssProxy | 反代 Emby/Jellyfin 字幕流，实时子集化字体并内嵌进 ASS | — | ✅ 3.1.2 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/fontinassproxy/README.md) |
 | **Emby 演职人员中文化** EmbyPeopleLocalize | 用 LLM 把 Emby 演职人员姓名与角色名翻译成简体中文并写回 nfo | ✅ 1.3.11 | ✅ 4.7.13 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embypeoplelocalize/README.md) |
-| **Emby 文件参数提取** EmbyFileParam | 扫描 Emby 媒体文件技术参数，季内聚合偏离点名，按洗版规则生成清单并逐季订阅 | — | ✅ 2.9.9 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embyfileparam/README.md) |
 | **字体分类管家** Zitifenlei | 字体归档整理 + ASS 字幕缺字体检查 + 字体子集化内嵌 | ✅ 1.2.24 | ✅ 3.8.3 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/zitifenlei/README.md) · [V2 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v2/zitifenlei/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md) |
 | **OpenClash 控制面板** OpenClashPanel | MoviePilot 内查看/管理 OpenClash·Mihomo：状态、策略组、测速、访问检查、OpenWrt 管理 | — | ✅ 1.12.6 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/openclashpanel/README.md) |
 | **MKV 工具箱** MkvToolkit | MKV 容器层编辑：字幕内封、音轨增删排序、字体附件、章节标题，支持队列/历史回滚 | — | ✅ 0.1.51 | [V3 手册](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/mkvtoolkit/README.md) |
@@ -120,28 +117,6 @@ MoviePilot-Plugins/
 
 📖 **完整手册（V3）：** [plugins.v3/embypeoplelocalize/README.md](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embypeoplelocalize/README.md)
 V2 版安装 `plugins.v2/embypeoplelocalize` 对应版本，功能相近，设置页与界面以 V2 版为准。
-
----
-
-### Emby 文件参数提取 EmbyFileParam
-
-**V3 2.9.9 · 适用 MoviePilot V3**
-
-扫描 Emby 媒体库中每个文件的技术参数（编码 / 分辨率 / HDR / 音轨 / 字幕 / 附件），按季聚合对比找出偏离季内主流配置的条目，按洗版规则生成需洗清单；剧集按异常季逐季订阅（MoviePilot 只支持按季订阅），并记录洗版等待。
-
-**核心特性**
-
-- **全参数提取**：视频编码、分辨率、位深、色彩（基色 / 色域 / 色彩转换）、帧率、码率；音轨编码 / 声道 / 语言；字幕格式、强制与听力障碍标记；附件流真实文件名。
-- **季内聚合与偏离点名**：同一季内对比各集参数，点名与主流配置不一致的集。
-- **洗版规则**：每个媒体库可跟随全局、选 MP 规则组或自定义参数（分辨率 / 动态范围 / 音轨 / 最低码率 / 中字等），也支持按文件名匹配。
-- **逐季订阅**：自动算出每季异常集，按最早异常集发起订阅，记录「洗版等待」与「正在洗」。
-- **增量与兜底扫描**：Webhook 增量入库、定时全量扫库、PlaybackInfo 探测。
-- **多 Emby 服务器**：支持配置多个 Emby 与扫描范围。
-- **可视化**：仪表盘需洗海报墙、任务状态与扫描进度；媒体库单集参数详情、音轨 / 字幕 / 附件明细。
-
-**安装要点**：先在 MoviePilot 中接入 Emby——插件会自动识别 MP 已配置的 Emby 服务，无需另填地址 / API Key；到插件设置页勾选要扫描的媒体库并保存启用（未勾选无法扫描）；再到仪表盘「快速操作」执行一次全量扫描；最后在媒体库页点「洗版规则」按库配置目标。
-
-📖 **完整手册（配置项 / 接口 / FAQ）：** [plugins.v3/embyfileparam/README.md](https://github.com/LXT-A-X/MoviePilot-Plugins/blob/main/plugins.v3/embyfileparam/README.md)
 
 ---
 
@@ -277,7 +252,6 @@ V2 版手册：[plugins.v2/zitifenlei/使用手册.md](https://github.com/LXT-A-
 
 - 感谢 [MoviePilot](https://github.com/jxxghp/MoviePilot) 提供插件框架与插件市场。
 - 各插件使用的第三方组件（如 uharfbuzz、fontTools、assfonts、mkvmerge、7-Zip/unar、Emby/Jellyfin 等）版权归其各自作者所有，使用时请遵守对应许可证。
-- Emby 文件参数提取插件中的部分媒体徽章图标（音轨 / HDR / 视频编码 / 分辨率等）取自并改自 [jurialmunkey/skin.arctic.fuse.3](https://github.com/jurialmunkey/skin.arctic.fuse.3)，该素材采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可，版权归原作者所有。
 - 本仓库插件代码由 **LXT-A-X** 编写与维护，仅供个人学习与自用；使用中产生的媒体文件与数据请自行备份。
 - 问题反馈与功能建议：<https://github.com/LXT-A-X/MoviePilot-Plugins/issues>
 
